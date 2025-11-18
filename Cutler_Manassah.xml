@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Cutler, Manassah</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         					<head>Manassah Cutler</head>
+            <p><lb/>Graduated at Yale college in 1765. The 11th of September 1771 he
+            <lb/>was ordained as a congregational minister, at what was then called
+            <lb/>Ipswich Hamlet, but now Hamilton, in Massachusetts. He was a man
+            <lb/>of a cheerful temper, fond of society; polite and hospital. To the members
+            <lb/>of his society, individually, he was a kind friend, counsillor, and
+            <lb/>asistant, during the fifty two years he was their pastor.</p>
+<p>            <lb/>He was an associate and agent of the Ohio land comparry, who in
+            <lb/>1787 or 1788, purchased of the United States a million and a half of
+            <lb/>acres of land. He went with the first emigrants from Massachusetts,
+            <lb/>to that country, to aid, assist, and direct them. He had great effici=
+            <lb/>=ency in founding the upper settlement on Ohio. He had
+            <lb/>a family. His wife died before him; but five of his children survived
+            <lb/>him. Some of his descendants are among the most respectable inhabi=
+            <lb/>=tants of the state of Ohio.</p>
+<p>            <lb/>He was a man of extensive and various learning. He distinguish=
+            <lb/>=ed himself by his attention to several branches of natural history. He
+            <lb/>was among the first who began scientifically to explore the botany of
+            <lb/>New England. He presented to the American Academy of Arts and Scien=
+            <lb/>=ces, a valuable account of indigenous vegetables, the produce of
+            <lb/>New England, botanically arranged. His collection was numerous.
+            <lb/> and was proof of his great industry. The society published his ac=
+            <lb/>=count in the first volume of their memoirs, a considerable number of his me=
+            <lb/>=dical plants have since been introduced as valuable articles in
+            <lb/> the New England materia medica.</p>
+<p>            <lb/>In 1789, Yale college, in which he was educated, conferred on him
+            <lb/>the degree of doctor of laws. He belonged to various literary societies. In
+            <lb/>1781, he was elected a member of the American Academy of Arts and
+            <lb/>Sciences; in 1784, of the Philadelphia Philosophical society; 1792,
+            <lb/>of Massachusetts Historical Society and of the Agricultural Society in
+            <lb/>that State; 1809, of the Philadelphia Linnean society; 1813, of the Ame=
+            <lb/>=rican Antiquarian society; 1815, of the New England Linnean
+            <lb/>Society; and an honorary member of the Massachusetts medical
+            <lb/>society. This year he published a century sermon.</p>
+<p>            <lb/>From the 4th of March 1801 to March 4th 1805, he was a representative
+            <lb/>in the 7th and 8th congresses of the United States. He was a strict unde=
+            <lb/>=viating federalist, devoted to the interests and views of that party.
+            <lb/>He seldom, if ever, took any part in the debates of the house, but was
+            <lb/>punctual in his attendance. He was too credulous for a politician,
+            <lb/>and his political views were too confined for a statesman.</p>
+<p>            <lb/>For several years before his death, he was much afflicted with
+            <lb/>asthmatic complaints. He died at Hamilton, on the 28th of July 1823,
+            <lb/>in the eighty first year of his age. His property was afterwards appraised at
+            <lb/>fifteen thousand dollars.
+         </p>
+      </body>
+  </text>
+</TEI>

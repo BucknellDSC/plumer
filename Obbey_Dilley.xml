@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Dilley Obbey</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <p>
+            <lb facs='#facs_11_r_tl_2' n='N001'/>632
+            <lb facs='#facs_11_r_tl_1' n='N002'/>1840
+            <lb facs='#facs_11_r_tl_3' n='N003'/>Dilley Obbey
+            <lb facs='#facs_11_r_tl_4' n='N004'/>Was formerly an inhabitant of Wilbraham in Massa=
+            <lb facs='#facs_11_r_tl_5' n='N005'/>chusetts; but removed to Derby in Vermont, where she lived
+            <lb facs='#facs_11_r_tl_6' n='N006'/>and died. She retained a considerable share of corporeal
+            <lb facs='#facs_11_r_tl_7' n='N007'/>strength and vigor while she lived, and her mental
+            <lb facs='#facs_11_r_tl_8' n='N008'/>faculties remained &quot;strong in death.&quot; Within two months
+            <lb facs='#facs_11_r_tl_9' n='N009'/>of the time of her decease, she was not only capable of per=
+            <lb facs='#facs_11_r_tl_10' n='N010'/>=forming household labor; but walked two miles, without
+            <lb facs='#facs_11_r_tl_11' n='N011'/>fatigue or complaint. She died the 28th of October 1840,
+            <lb facs='#facs_11_r_tl_12' n='N012'/>aged 102 years and six months.
+         </p>
+      </body>
+  </text>
+</TEI>

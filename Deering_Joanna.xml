@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Deering, Joanna</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="deering_joan" n="413" ana="1826">	
+            <pb n='128'/>
+            <head>Joanna Deering</head>
+            <p><lb/>Of Bartlett, New Hampshire, New Hampshire, retained the use
+               <lb/>of her reason as long as she lived. She died February 6. 1826, aged
+               <lb/>one hundred years four months and seventeen days.</p>
+         </div>
+      </body>
+  </text>
+</TEI>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Franklin, William Temple</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>            
+            <head>William Temple Franklin</head>
+            <p><lb/>The son of William Franklin, and grandson of Benjamin
+            <lb/>Franklin, was born in the begining of the year 1760. In infancy
+            <lb/>he lived with his grandfather, and received from him his educa=
+            <lb/>=tion. He also accompanied his grandfather to France, when the
+            <lb/>latter was sent as a minister to the French court. It was the inten=
+            <lb/>=tion of doctor Franklin, to have placed his grandson where he
+            <lb/>might be qualified for the profession of law. But the constant
+            <lb/>occasion he had for his services as private secretary induced the
+            <lb/>doctor to keep him in that station during the long period he was
+            <lb/>minister in France. As this prevented him from studying law,
+            <lb/>the grand father applied to congress, recommending his grandson
+            <lb/>for an appointment in the diplomatic corpse; but congress de=
+            <lb/>=clined granting his request. In 1784 he sent him to his father,
+            <lb/>then at London; who conveyed to him six hundred acres of
+            <lb/>land in New Jersey, lying on the navigable waters of the
+            <lb/>Delaware, within about sixteen miles of Philadelphia. In
+            <lb/>1786, he was employed in the study and practice of agriculture,
+            <lb/>on his farm in New Jersey; and appeared to have relinquished
+               <lb/>the business of a politician. In April 1787 he resided on his estate
+               <lb/>in New Jersey; but was desirous of public life, and of returning
+               <lb/>to Europe.</p>
+<p>               <lb/>He was a man of sagacity, and of a sound judgment. Of
+               <lb/>great diligence and activity; of exact probity, and strict fidelity.
+               <lb/>Was perfect master of the French language, of good address in
+               <lb/>transacting business, and of genteel appearance.</p>
+<p>               <lb/>In May 1789 he was with his grandfather at Philadelphia.
+               <lb/>He afterwards went to London. Was editor of his grandfathers
+               <lb/>works, and wrote a continuation of his life. On the 25th of May
+               <lb/>1823, he died at Paris in France, in the sixty fourth year
+               <lb/>of his age.</p>
+      </body>
+  </text>
+</TEI>

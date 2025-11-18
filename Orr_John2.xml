@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Orr, John (2)</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <head>John Orr</head>
+            <p><lb/>An inhabitant of Bedford, New Hampshire, was a zealous supporter
+            <lb/>of the American revolution. He was a lieutenant under general
+            <lb/>Stark; and early in the battle of Bennington was wounded, in
+            <lb/>consequence of which he had a stiff knee, and was a cripple during
+            <lb/>the remainder of his life.</p>
+<p>            <lb/>He was afterwards for many years representative, and nine
+            <lb/>years a senator in the New Hampshire legislature. He was several
+            <lb/>years a candidate for the council, but not elected.</p>
+<p>            <lb/>At the time of his death he was the oldest justice of the peace then living
+            <lb/>in the county of Hillsborough. He had been in the commission
+            <lb/>more than twenty years; and as a majestrate was much esteemed.
+            <lb/>In politics he was a zealous decided republican, and uniformly
+            <lb/>adhered to that party.</p>
+<p>            <lb/>He possessed a sound judgment, discriminating mind, and a
+            <lb/>retentive memory.</p>
+<p>            <lb/>He died at Bedford, in January 1823 aged seventy five years.</p>
+      </body>
+  </text>
+</TEI>

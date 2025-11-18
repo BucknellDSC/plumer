@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chauncy, Charles (3)</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <head>Charles Chauncy</head>
+            <p><lb/>Was a direct descendant from Charles Chauncy the second
+            <lb/>president of Harvard college, and was born at Durham, Connec=
+            <lb/>=ticut, on the 30th of May 1747. In November 1767 he was admit=
+            <lb/>=ted to the bar; &amp; afterwards removed to New Haven, where he
+            <lb/>spent the remainder of his days. In 1776 he was appointed se=
+            <lb/>=cretary of the state of Cornecticut; &amp; in 1789 judge of the superior court,
+            <lb/>which office he held till 1793, when he retired from public life.
+            <lb/>He was familiar with ancient &amp; modern languages, with law,
+            <lb/>theology, and miscellaneous literature. In the early part of his life
+            <lb/>he was extensively engaged in the practice of the law, which to him
+            <lb/>was uncommonly lucrative. He was a learned, distinguished lawyer,
+            <lb/>and an able advocate. As a judge he was upright &amp; independent.
+            <lb/>For forty years he was an instructor in jurisprudence; and had
+            <lb/>many students in his office.
+            <lb/>A few years before his death, Middlebury collge conferred on him
+            <lb/>the degree of doctor of laws. He was president of the first agricultural
+            <lb/>society in Connecticut, of which he was an efficient founder; and
+            <lb/>a member of the Antiquarian Society. His superior native faculties
+            <lb/>improved by intense study for more than sixty years rendered him
+            <lb/>one of the most learned men in the state; and his house was pre-emi=
+            <lb/>=nently the abode of science, hospitality, and religion.
+            <lb/>He died at New Haven, on the 28th day of April 1823, in the seventy
+            <lb/>sixth year of his age.</p>
+      </body>
+  </text>
+</TEI>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Thomson, Charles</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         					<head>Charles Thomson</head>
+            <p><lb/>Was the third son of John Thomson, &amp; was born in Ireland,
+            <lb/>November 1729. When about ten years of age he came to America in
+            <lb/>company with his father &amp; three brothers. His father died in the
+            <lb/>ship in which they were passengers. After entering the capes of the
+            <lb/>Delaware, the captain with-held from the children their father&apos;s pro=
+            <lb/>=perty, which was said to have been considerable, &amp; put them on shore
+            <lb/>at New Castle, with very slender means of providing for themselves in
+            <lb/>a strange country.</p>
+<p>            <lb/>Charles had a great taste for learning, &amp; his greatest anxiety was
+            <lb/>to obtain a good education. One of his brothers furnished him with
+            <lb/>money, from one quarter to another, to pay for his schooling, which
+            <lb/>he afterwards gratefully repaid, by purchasing a plantation, &amp; presen=
+            <lb/>=ting to his brother. It was his good fortune, to place himself at  the school
+            <lb/>of Dr. Allison, a clergyman of high character for classical learning
+            <lb/>who at that time resided at Thunder-Hill, in Maryland. In those
+            <lb/>times of simplicity, books were very scarse, so that a single lexi=
+            <lb/>=con served the whole school. One of the boys who had been at
+            <lb/>Philadelphia, had brot down a volume of the Spectator, which
+            <lb/>Charles read with incredible delight; upon his school-fellow telling
+            <lb/>him, that a whole sett were on sale at a book store in the
+            <lb/>city, at a price at which his little store of cash could afford, he set
+            <lb/>off the next day, without asking leave, walked to Philadelphia,
+            <lb/>&amp; having possessed himself of the treasure, returned to school with=
+            <lb/>=out further delay; when the motive of his absence being known,
+            <lb/>it procured his pardon.</p>
+<p>            <lb/>At this seminary he obtained a knowledge of the Greek &amp; Latin
+            <lb/>languages, of the mathematic&apos;s, &amp; such other acquirements, as enabled
+            <lb/>him when or very young man to keep the Quaker academy in Phila=
+            <lb/>=delphia, with considerable credit to himself, &amp; profit to his pupils.
+            <lb/>He afterwards acquired a knowledge of the French language; &amp;
+            <lb/>was considered an accurate &amp; learned astronomer. Chastellux
+            <lb/>said, he was a well informed man, &amp;, tho he mixed little with
+            <lb/>society, was polite &amp; amiable.</p>
+<p>            <lb/>His person was elegant &amp; prepossessing. He was six feet in height,
+            <lb/>remarkably erect in his gait, neat in his person, dignified in his
+            <lb/>deportment, &amp; interesting in his conversation.</p>
+<p>            <lb/>Soon after he left the Quaker Academy he married the daughter of
+            <lb/>James Mather, of a respectable family, who lived at Chester, Penn=
+            <lb/>=sylvania; &amp; he went into business in Philadelphia. His wife
+            <lb/>was an amiable woman, but soon died; by her he had two
+            <lb/>children, twins, who died infants.</p>
+<p>            <lb/>His acquaintance commenced with Dr. Franklin, by his intro=
+            <lb/>=ducing himself to that distinguished man, stating his youth,
+            <lb/>inexperience, &amp; unprotected situation, &amp; entreating him to
+            <lb/>afford his countenance &amp; advice, &amp; if he should find him worthy,
+            <lb/>his friendship—which was upon trial, fully accorded, &amp; continued
+            <lb/>thro the doctor&apos;s life. At that time he belonged to a club, modelled
+            <lb/>upon that of the famous Junta to which Franklin had belonged, when
+            <lb/>they used to discuss political questions, &amp; were constantly on the alert
+            <lb/>to render services to their fellow citizens.</p>
+<p>            <lb/>He was an early, constant, &amp; inflexible supporter of the American
+            <lb/>revolution. His principles were strictly republican—he hated all
+            <lb/>the &quot;necessities&quot; of royalty, &amp; the pomp &amp; trappings of aristocracy. He
+            <lb/>was one of the first in Pennsylvania who avowed opposition to the
+            <lb/>stamp act.</p>
+<p>            <lb/>The city &amp; county of Philadelplia elected him a member of the pro=
+            <lb/>=vincial house of deputies, who were chosen by the counties, &amp; met
+            <lb/>in that city on the 15th of July 1774. That assembly appointed him
+            <lb/>their clerk, &amp; one of the committee to write to the neighboring co=
+            <lb/>=lonies to communicate their proceedings.</p>
+<p>            <lb/>Late in August of that year he married his second wife, Hannah the
+            <lb/>daughter of Richard Harrisson of Merion in Pennsylvania, by whom
+            <lb/>he became possessed of the fine estate of Harrington, where he afterwards
+            <lb/>lived. She was an excellent woman. She never complained of any
+            <lb/>inconvenience resulting from their situation in consequence of the
+            <lb/>war; but did every thing in her power to lighten difficulties and
+            <lb/>assist him. His business, he was aware, was too confidential to be
+            <lb/>intrusted to a secretary or cleck—she aided him with her pen, &amp; the
+            <lb/>archieves of the Revolution contain many of her transcripts.</p>
+<p>            <lb/>On the fifth of September in that year, the congress of the United
+            <lb/>Colonies, then assembled at Philadelphia, unanimously elected him
+            <lb/>their secretary. On the same day, being the monday following his
+            <lb/>second marriage, he came to the city; just as he alighted from his
+            <lb/>carriage the doorkeeper of congress ascorted him with a message from
+            <lb/>them, requesting his attendance. Surprised at this, not being
+            <lb/>able to conjecture why he was wanted, he followed the messenger to
+            <lb/>Carpenter&apos;s Hall, entered congress, walked up the aisle, bowed to the
+            <lb/>president, &amp; informed him he awaited his pleasure. The president
+            <lb/>replied, &quot;Congress desire the favor of you, Sir, to take their minutes.&quot;
+            <lb/>He bowed &amp; took his seat at the desk.</p>
+<p>            <lb/>He kept his station as secretary of congress untill the government
+            <lb/>was organized under the new constitution of the United States; &amp; in
+            <lb/>July 1789 delivered to president Washington the records &amp; papers
+            <lb/>belonging to that office. As sole secretary of the revolutionary con=
+            <lb/>=gress he enjoyed the entire confidence of that body, &amp; of the country,
+            <lb/>&amp; the personal friendship of the greatest &amp; best Americans. He stood
+            <lb/>among them like the personification of probity, firmness &amp; regularity.
+            <lb/>He did his duty faithfully &amp; with great reputation to himself, &amp; ad=
+            <lb/>=vantage to his country. When he accepted that office he resolved, &amp; while
+            <lb/>he held it he adhered to it, in despite of all consequences, never to put his
+            <lb/>official signature to any paper, for the accuracy of which he could not
+            <lb/>vouch as a man of honor; hence the value of his integrity was apparent in
+            <lb/>the implicit credit with which the public received whatever was published
+            <lb/>with the sanction of his name. His services were also very great in congress
+            <lb/>in various ways; such as reconciling the members, repressing extra=
+            <lb/>=vagancies, &amp; detecting errors, in whatever came withien the sphere of
+            <lb/>his business.</p>
+<p>            <lb/>His natural temper was remarkably good &amp; cheerful, &amp; nothing delight=
+            <lb/>=ed him more than free &amp; social conversation with his friends. He
+            <lb/>possessed a great share of natural sagacity; he seemed to penetrate into
+            <lb/>the character of men, &amp; into their motives, with surprising facility, but
+            <lb/>he could, when provoked, or the occasion required it, use a caustic se=
+            <lb/>=verity in reproof, which was felt the more severely, as not inflicted
+            <lb/>willingly.</p>
+<p>            <lb/>He was one of the most virtuous, stedfast, energetic, &amp; useful patriots
+            <lb/>of the revolution. Few names connected with the history of American
+            <lb/>independence deserve more honor than his, in reference both to his pub=
+            <lb/>=lic &amp; private merits. He was a model of rigid integrity. The Indians
+            <lb/>instinctively named him _the man of truth_.</p>
+<p>            <lb/>When president Hancock, on the 31st of October 1777, obtained leave of absence
+            <lb/>from congress for two months, they appointed Mr Thomson to officiate as
+            <lb/>their president untill a new choice should be made. He continued for
+            <lb/>a considerable time to perform the duties of that office with great pro=
+            <lb/>=priety.</p>
+<p>            <lb/>So extensive was his general information, particularly in every
+            <lb/>thing relating to this country, that Mr Jefferson, after having writ=
+            <lb/>=ten his celebrated notes on Virginia &amp; before they were published, submitted
+            <lb/>them to mr Thomson for inspection; he returned them with his re=
+            <lb/>=marks, which mr Jefferson considered so valuable that he published
+            <lb/>them as an appendix in his edition of 1794, making twenty pages of
+            <lb/>interesting facts &amp; lucid reasoning.</p>
+<p>            <lb/>In 1789 congress deputed him to notify general Washington of his election
+            <lb/>to the presidency. He waited on him at Mount Vernon, &amp; accompanied
+            <lb/>him on his journey to the seat of government. The president was
+            <lb/>desirous of retaining him in public service, &amp; offered him office, but
+            <lb/>he declined, saying &quot;the suitable hour for his retirement was now come.&quot;
+            <lb/>In 1792, his friends proposed him as a candidate for representative in
+            <lb/>congress, &amp; tho he declined, he had 14,894 votes.</p>
+<p>            <lb/>He retired to his seat in Lower Merion township in Montgomery
+            <lb/>county, ten or twelve miles from Philadelphia, in an ancient &amp;
+            <lb/>retired, but spacious mansion, a very entensive but well cultivated
+            <lb/>farm, which he called Harrington. He possessed a mind naturally strong
+            <lb/>&amp; perspicacious, which he enriched with various learning, ancient
+            <lb/>&amp; modern, that became a constant source of gratification &amp; employ=
+            <lb/>=ment to him in his retirement.</p>
+<p>            <lb/>His erudition &amp; skill, especially in Greek literature, do honor to our
+            <lb/>country. He compleated a translation of the Septuagint version of the
+            <lb/>old &amp; new testament scriptures, &amp; of the original of the new testament,
+            <lb/>which is a valuable acquisition to biblical criticism. This work he published
+            <lb/>in 1808 in four volumes 8vo, without note, advertisements, or preface.
+            <lb/>It was the first of the leisure of twenty years.</p>
+<p>            <lb/>In 1802, he was placed at the head of the Pennsylvania electors of
+            <lb/>president &amp; vice president of the United States. This important office,
+            <lb/>the duties of which are performed in a single day, was the last he held.
+            <lb/>He was a very religions conscientious man—strictly moral, attending
+            <lb/>more to the spirit than to the forms of religion; but had a firm unshaken
+            <lb/>faith in christianity. The chief case of his old age was to prepare him=
+            <lb/>=self for a future life beyond the grave.</p>
+<p>            <lb/>A few years before his death he dwelt with peculiar interests on the
+            <lb/>scene of the revolutionary war, &amp; related with precision many anecdotes of
+            <lb/>prominent characters. He then enjoyed tolerable health &amp; walked with
+            <lb/>considerable ease; his sight was good, he read without spectacles; but
+            <lb/>his hearing was impaired. A year or two before his death he suf=
+            <lb/>=fered much from the decays of nature, &amp; his mind was in ruins, tho
+            <lb/>it still retained the remains of superior intellect, far from being
+            <lb/>puerile, it bore the impress of greatness. It resembled a building
+            <lb/>formed by the nicest rules of architecture, impaired by the wasting
+            <lb/>hand of time whose fitness &amp; proportions were still apparent.</p>
+<p>            <lb/>The family of which he was a member were noted for their longevity;
+            <lb/>and about a year before his death, he observed to a friend who visited
+            <lb/>him, that it was strongly impressed on his mind that he should live
+            <lb/>untill he entered his hundreth year. But he died on the 16th day of
+            <lb/>August 1824, in the ninty fifth year of his age.</p>
+<p>            <lb/>The court of law was sitting in the county of Montgomery at the time
+            <lb/>of his death; but on the day of his interment they adjourned, &amp; attended
+            <lb/>the funeral as a mark of respect to his distinguished character.</p>
+      </body>
+  </text>
+</TEI>

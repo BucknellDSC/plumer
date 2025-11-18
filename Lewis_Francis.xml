@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Lewis, Francis</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <head>Francis Lewis</head>
+            <p><lb/>Was an inhabitant of Tisbury in Massachusetts. For thirty
+            <lb/>two years he dressed as a woman, and was supposed to be such.
+            <lb/>After that he wore his proper apparel as a man, and lived the
+            <lb/>remainder of his life in the marriage state, and left numerous
+            <lb/>descendants. He died January 1823, aged ninty three years.</p>
+      </body>
+  </text>
+</TEI>

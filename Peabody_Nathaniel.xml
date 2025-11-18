@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Peabody, Nathaniel</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         	<div xml:id="peabody_nat" n="307-313" ana="1823">
+         	   <head>Nathaniel Peabody</head>
+            <p><lb/>The son of Jacob Peabody, was born at Topsfield in the county of
+            <lb/>Essex in Massachusetts, the 18th day of February old style, corresponding
+            <lb/>with the first day of March 1741. His mother was Susannah Rogers,
+            <lb/>a woman of a strong cultivated mind; and his father a physician_a
+            <lb/>man of literature and science. Nathaniel received his education
+            <lb/>entirely from his father, having, it is said, never attended school a day
+            <lb/>in his life. He studied and practised physic with him, from twelve to eighteen
+            <lb/>years of age, when his father died.</p>
+<p>            <lb/>At about the age of twenty, he went to that part of Plaistow in New
+            <lb/>Hampshire, which was afterwards annexed to Atkinson, and soon ac=
+            <lb/>=quired extensive practise as a physician; and had a number of students
+            <lb/>in medicine with him. The first day of March 1763, the day he
+            <lb/>was twenty two years of age, he married Abigail, the daughter of
+            <lb/>Samuel Little Esq of Plaistow; but he had no child by her; she
+            <lb/>survived him.</p>
+<p>            <lb/>The 30th of April 1771 Governor Wentworth appointed him a Justice of
+            <lb/>the Peace &amp; Quorum. In June 1777 he was appointed by the General Court,
+            <lb/>and commissioned by President Weare a Justice of the Peace and Quorum
+            <lb/>for the County of Rockingham. In 1784 he was appointed a Justice of
+            <lb/>the Peace and Quorum throughout the State; and in 1789 he was reap=
+            <lb/>=pointed.</p>
+<p>            <lb/>The 27th of October 1774, Governor Wentworth appointed him Lieute=
+            <lb/>=nant Colonel of the seventh regiment of the New Hampshire militia,
+            <lb/>He was an early decided Advocate for the American Revolution. In
+            <lb/>April 1775, he resigned the commissions, which he held from Governor Went=
+            <lb/>=worth under the authority of the British King. It is said, he was the
+            <lb/>first man in New Hampshire who resigned a commission under
+            <lb/>the King on account of political opinions. He and a few others obtain=
+            <lb/>=ed possession of the King&apos;s fort near Portsmouth, and took from thence 100
+            <lb/>barrels of gunpowder, &amp; other munitions of war, and carried them into
+            <lb/>the interior of the country. During the whole of the war of the Revolu=
+            <lb/>=tion, he was an active efficient supporter of the rights and claims of
+            <lb/>his country. In the darkest periods of the revolutionary war, his
+            <lb/>faith was strong that the United States would eventually succeed.</p>
+<p>            <lb/>The 26th of November 1776, he was a member of the Convention,
+            <lb/>from about forty towns in New Hampshire and Massachusetts, which
+            <lb/>=met at Dracut in Massachusetts, and clerk of the Convention. The object of the
+            <lb/>Convention was to regulate and reduce prices, and prevent the depre=
+            <lb/>=ciation of the paper currency. He was chairman of one of the Committees
+            <lb/>to draft their petitions, and to present one of them to the Legislature..
+            <lb/>In December 1776, he was representative of the towns of Atkinson and
+            <lb/>Plaistow in the legislature of New Hampshire, and the three following
+            <lb/>years; in 1779 and the five following; in 1787, &amp; the two following years;
+            <lb/>and in the years 1791, 1793, and 1795, being in all fifteen years. In 1791,
+            <lb/>soon after the house was organized, he resigned, being elected a member
+            <lb/>of the Senate. In the year 1787 he was speaker _pro-tem_, and in 1791, 1793,
+            <lb/>and 1795 he was Speaker of the House.</p>
+<p>            <lb/>In the years 1781, 1790 and 1792 he was a member of the New Hampshire
+            <lb/>Senate; and in the years 1784, 1785 and in 1791, a member of the Council.
+            <lb/>He was an active efficient member of the legislature, and was appointed
+            <lb/>a member of a number of important committees. That of the New Hamp=
+            <lb/>=shire Committee of Safty, of which he was a member, was of all others the
+            <lb/>most important. This Committee, during its existence, was considered as
+            <lb/>the Executive of the State, and in the recess of the Legislature, exercised
+            <lb/>legistlative authority. &quot;His shrewdness, vigilance, and activity, qualified him
+            <lb/>in a peculiar manner for the station; and it is said, he was eminently
+            <lb/>successful in detecting and exposing the treasonable practise of the tories.&quot; (1 Richard Bartlett)
+            <lb/>July 10th 1777, he was first appointed a member of this committee, and held
+            <lb/>it till February 1779. In 1779 he served on that committee forty two
+            <lb/>days.</p>
+<p>            <lb/>The 18th of July 1777 he was appointed a member of the Committee
+            <lb/>to meet at Springfield the 30th of that month Committees from
+            <lb/>Massachusetts, Rhode Island, Connecticut, and New York, upon the
+            <lb/>subject of the currency, taxes, and the preventing of monopoly and
+            <lb/>oppression. They reported, That the money should be redeemed by
+            <lb/>the issue of Treasury notes on interest, that the act for regulating
+            <lb/>prices be repealed; and that provision be made for the families of
+            <lb/>those soldiers who had enlisted for three years or during the war.</p>
+<p>            <lb/>The 23d of that month he, with Josiah Bartlet, was appointed to go
+            <lb/>to Bennington, and provide things necessary for the soldiers under
+            <lb/>the command of General Stark. The 25th of December following, he was
+            <lb/>appointed one of the two Commissioners to meet the Commissioners
+            <lb/>from Massachusetts, Rhode Island, Connecticut, New York, New
+            <lb/>Jersey, Pennsylvania and Delaware, at New Haven the 15th of
+            <lb/>January 1778_ to ascertain and regulate the price of labor, manufac=
+            <lb/>=tures, internal produce, and commodities imported from foreign
+            <lb/>countries, and charges of tavernors. The 16th of November 1779 the
+            <lb/>legislature of New Hampshire appointed him a Commissioner to meet
+            <lb/>those from other States at Philadelphia in January following to
+            <lb/>consider the expediency of limiting the prices of merchandise &amp;
+            <lb/>the produce of this country, and to devise ways and means to prevent
+            <lb/>the depreciation of our currency. Early in the Revolution he
+            <lb/>and Jonathan Blanchard, neither of whom were lawyers, were
+            <lb/>appointed to perform the duties of Attorney General, which they did.
+            <lb/>Peabody had a taste for the science of law; and this, with his other
+            <lb/>qualifications, enabled him to appear in the legislature superior
+            <lb/>to most of the members, and gave him considerable influence.</p>
+<p>            <lb/>In 1789 he was chairman of the Committee to examine the laws
+            <lb/>of the State, and directed to report what laws, if any, militated
+            <lb/>against the constitution and laws of the United States. He was
+            <lb/>also appointed one of the committee to revise the militia law;
+            <lb/>and in 1790 was one of the Committee to select and revise the
+            <lb/>laws.</p>
+<p>          <lb/>The 19th of July 1777 he was appointed Ajdutant General of
+            <lb/> the New Hampshire militia, with the rank of colonel; and the
+            <lb/>year following commanded a regiment at Rhode Island under
+            <lb/>the command of General Whipple. The 25th of March 1785 he was
+            <lb/>appointed Brigadier General of the New Hampshire Cavalry.</p>
+<p>            <lb/>But on the 22d of June 1786, the house of Representatives appoin=
+            <lb/>=ted a Committe to prepare an address to the President, for
+            <lb/>his removal from the command as Brigadier General of the Light
+            <lb/>Horse. The next day the Committee reported an address requesting that he should be re=
+            <lb/>=moved. In their report they say his appointment to that command
+            <lb/>has given much uneasiness to the good people of the State;
+            <lb/>and that &quot;Gentlemen of character and fortune will not serve
+            <lb/>under him.&quot; This report was accepted by the House. Yet on the
+            <lb/>27th of March 1793, Peabody was promoted to the office of Major-
+            <lb/>General, which he held till 1795, when he resigned that command.</p>
+<p>            <lb/>On the 25th of March 1779, he was elected a delegate to the
+            <lb/>Congress of the United States, and took his seat the 22d day of
+            <lb/>June following, and held it one year. He was an active, ef=
+            <lb/>=ficient member. Was appointed one of the Medical Committee,
+            <lb/>which at that period was an important trust. On the 13th of
+            <lb/>April 1780, he was appointed on the Committee to visit the Army
+            <lb/>to consult with the Commander in Chief; the Commissary,
+            <lb/>and Quarter Master General, upon the defects of the existing
+            <lb/>system relative to those departments; to consolidate the regiments;
+            <lb/>ascertain the state and condition of the army; and what measures were
+            <lb/>necessary to supply its wants.</p>
+<p>            <lb/>The 2sth of June 1785, he was by the Legislature appointed a delegate
+            <lb/>to Congress for one year from the first of November following;
+            <lb/>but from some cause, tho he did not decline the appointment,
+            <lb/>he did not proceed to Congress. The 14t of June 1786, the house of
+            <lb/>representatives, Voted, &quot;That the honorable Nathaniel Peabody
+            <lb/>Esq, who was appointed a delegate from this State to the Congress
+            <lb/>of the United States, for the current year, be recalled, and that his
+            <lb/>Excellency, the President, be desired to notify him thereof.</p>
+<p>            <lb/>In 1783, he was a member of the Convention to form a constitution
+            <lb/>for the State; and in September 1791, of the Convention, appoin=
+            <lb/>=ed to revise it. The last Convention, at their first session
+            <lb/>apointed him one of the Committee to whom they referred the
+            <lb/>amendments which they proposed. As a member of that Committee
+            <lb/>he appeared more disposed to perplex and embarrass, than to
+            <lb/>aid and promote, their business.</p>
+<p>            <lb/>The 14th of December 1784 he was appointed a judge of the
+            <lb/>Court of Common Pleas; but declined the office. On the 12th
+            <lb/>of November 1788, the house of Representatives, yea 40 nays 36,
+            <lb/>elected him a senator to the Congress of the United States. The same
+            <lb/>day the New Hampshire Senate non-concurred the appointment,
+            <lb/>yeas one, nays ten. He was afterwards, the same year a candi=
+            <lb/>=date for Representative to Congess; but was not elected.
+            <lb/>In 1790, he was one of the principal founders of the New Hamp=
+            <lb/>=shire Medical Society. This year it was incorporated. He
+            <lb/>was afterwards, in the same year, the principal founder of the
+            <lb/>Atkinson Academy, which was then incorporated. He endowed
+            <lb/>the Academy with a grant of one thousand acres of uncultivated land
+            <lb/>in the northerly part of the State. From him the Preceptor received
+            <lb/>his principal support for a few of the first years. In 1791, Dart=
+            <lb/>=mouth College conferred on Peabody the degree of Master of
+            <lb/>Arts.</p>
+<p>            <lb/>In 1795, he had become so unpopular as to be convinced
+            <lb/>he could not be elected to any office, and therefore made a
+            <lb/>merit of publickly declining to be a candidate. He avoided visiting
+            <lb/>the Legislature; and was seldom seen from his own house. He
+            <lb/>claimed large tracts of uncultivated wilderness land in the north=
+            <lb/>=ern parts of New Hampshire. His title to some of those lands was
+            <lb/>not good; the annual taxes on them was considerable; and these few
+            <lb/>purchases in the market. His claim to those lands, instead of
+            <lb/>increasing, diminished his property. It neither afforded the means
+            <lb/>of living, or of paying debts. For many years he refused to record his deeds
+            <lb/>and his creditors declined levying their executions on estate that he claimed.</p>
+<p>            <lb/>His style of living for many years exceeded his income, &amp; the increasing
+            <lb/>interest on his debts, eventually made him a bankrupt. One
+            <lb/>of his creditors, doctor Flagg, then of Worcester, arrested his body
+            <lb/>and committed him to the gaol in Exeter, and he lived within
+            <lb/>the limits of the prison yard he occupied a houese as long as
+            <lb/>he lived. He submitted to his imprisonment, with firrmess and
+            <lb/>apparently without souring his temper.</p>
+<p>            <lb/>He was a man of a strong discriminating mind, upon general
+            <lb/>=politics, and the principles and practise of medicine. In early life
+            <lb/>he was considered a well informed and skilful physician. When
+            <lb/>confined within the limits of the prison yard he resumed &amp; continued
+            <lb/>the practise. There his wit and anecdote were amusing, and to many
+            <lb/>were pleasing.&quot; Patients came to him from distant parts, and he cured
+            <lb/>or alleviated many difficult chronic cases 
+            <lb/>beyond the skill of his younger contemporaries. His manner as
+            <lb/>well as his application was always pleasing, and his wit and
+            <lb/>humor made him popular. About a year before he died, a young
+            <lb/>girl was brot to him troubled with a humour or glandular
+            <lb/>swelling on her neck; the anxious mother dreaded the Scrofula,
+            <lb/>which she called by the ancient name of the _King&apos;s Evil_. She
+            <lb/>asked him if it was not the _King&apos;s Evil_, and feared he would
+            <lb/>answer in the affirmative. The General replied, &apos;_King&apos;s
+            <lb/>Evil, King&apos;s Evil_! I know of none who have the _King&apos;s Evil,
+            <lb/>but Tories_&apos; This answer excited a laugh, dispelled her fears, and
+   <lb/>produced a good effect.&quot; (2 Richard Bartlet)</p>
+<p>            <lb/>He was vain and opinionative. &quot;At middle age,&quot; says Bart=
+            <lb/>=let, &quot;he was almost passionately fond of dress and ostentatious
+            <lb/>parade, and expended large sums for such purposes. He was a fine
+            <lb/>horseman, dressed in fine clothes, booted and spurred, and usually
+            <lb/>travelled with fine horses, attended by a servant. His percep=
+            <lb/>=tions were quick-his invention active, and his memory tenaci=
+            <lb/>=ous. On some subjects he acquired more influnce then he me=
+            <lb/>=rited. His disposition was hasty, but on many occasions could
+            <lb/>check and regulate his passion to the object he had in view.&quot; In
+            <lb/>his habits he was regular and correct; he eat and drank but little,
+            <lb/>and that of the best; seldom slept more than four or five hours
+            <lb/>often not over two, and those the latter part of the night.&quot; (3 Richard Bartlet) He
+            <lb/>was a hospitable man.</p>
+<p>            <lb/>He had talents; but was more distinguished for his caustic wit and
+            <lb/>satirical ridicule, than for sound practical common sense. He had
+            <lb/>greater talents and more success in defeating, than in originating
+            <lb/>measures. In the legislature, tho often unsuccessful in prosecuting
+            <lb/>his own purposes, he seldem failed, when he attempted it, of defeat=
+            <lb/>=ing the projects of others. His success was in pulling down, not in
+            <lb/>building up. He was an unchanging Democrat, and constantly vindi=
+            <lb/>=cated and supported his partizans, and generally all popular
+            <lb/>democratic measures.</p>
+<p>            <lb/>Tho vain and insolent, he was cautions and cunning. He
+            <lb/>was an artful, intriguing, unprincipled man. Practised
+            <lb/>too much deception, finess and management to be fair or ho=
+            <lb/>=norable. He was too immoral to impose upon those who tho=
+            <lb/>=roughly knew him. As to religion he had no faith in Judaism
+            <lb/>or Christianity; and often made rash, imprudent observations
+            <lb/>upon both those systems of theology.</p>
+<p>            <lb/>On the 27 of June 1823, he died calmly within the limits
+            <lb/>of the prison yard at Exeter, in the 83d year of his age.
+         </p></div>
+      </body>
+  </text>
+</TEI>

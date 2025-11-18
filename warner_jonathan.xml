@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/LEAF-VRE/code_snippets/refs/heads/main/CSS/leaf.css" title="LEAF" alternate="no"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Jonathan Warner</title>
+            <author>William Plumer</author>
+         </titleStmt>
+         <publicationStmt>
+            <p>The Plumer Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div>
+            <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_005.jpg" n="1"/>
+           <head><title>Jonathan Warner.</title></head>
+         <p><lb/>The son of Daniel Warner, formerly chief justice of the court
+         <lb/>of common pleas for the province of New Hampshire, was born at
+         <lb/>Portsmouth in that province on the 6th of September 1726.
+         <lb/>He was educated a merchant, &amp; as such did considerable busi=
+         <lb/>=ness. The 25th of June 1766 he took his seat as a counciller under
+         <lb/>the royal government; but during the resolution be supported
+         <lb/>the cause of his country against the usurpations of the British
+         <lb/>government. He was a man of decent talents, firm &amp; perseve=
+         <lb/>=ring in his measures, but of gentlemanly manners. He
+         <lb/>regularly attended the polls at sixty six annual town meet=
+         <lb/>=ings, &amp; often presided as moderator; &amp; probably was the oldest
+         <lb/>magestrate in the State. He was not wealthy; &amp; died childless
+         <lb/>at the place of his nativity on the 15th day of May 1814, in his
+         <lb/>eighty eighth year.</p>
+         </div>
+      </body>
+  </text>
+</TEI>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Smith, William</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="smith_will" n="21|304" ana="1823">
+            <head>William Smith</head>
+            <p><lb/>Of Albermarle County, Virginia, before Braddock&apos;s defeat, served
+               <lb/>against the Indians as a captain in a campaign, under the com=
+               <lb/>=mand of George Washington, who was then a colonel. In the American
+               <lb/>revolutionary war he fought in several battles. He was distinguished
+               <lb/>for his bravery and devotion to his country. During many of the last
+               <lb/>years of his life, he read his bible without spectacles. On the 12th of Febu=
+               <lb/>=ary 1823, he died aged ninty six years.</p>
+         </div>
+      </body>
+  </text>
+</TEI>

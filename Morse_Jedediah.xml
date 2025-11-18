@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Jedediah Morse</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="morse_jed" n="413-417" ana="1826">
+            <head>Jedediah Morse</head>
+            <p><lb/>Was a native of Woodstock in Connecticut, and was
+               <lb/>born there in the year 1761. He graduated at Yale College in
+               <lb/>1783. On the 30th of April 1789 he was installed as Pastor of the
+               <lb/>Congregational Society in Charlestown in Massachusetts.
+               <lb/>He declared himself a Calvinist. A beleiver in the Trinity_in
+               <lb/>the Eternal God-head of Jesus Christ_the doctrine of Predesti=
+               <lb/>=nation_of Special Grace_and the Divine Right of Infant
+               <lb/>Baptism. He was indeed a strict, rigid Calvinist. As member
+               <lb/>of the board of Overseer of Harvard University, he insisted
+               <lb/>that in the choice of a Professor of
+               <lb/>Divinity the Board were bound to elect a Calvinist. In 1821
+               <lb/>he was dismissed by the Congregation at Charlestown from being their Pastor.
+               <lb/>He received the honorary degres of Doctor in Divinity and
+               <lb/>Doctor of Laws.</p>
+            <p><lb/>In early life he commenced the labor of an Author. The
+               <lb/>largest works he wrote and published were the _American
+               <lb/>Geography, the School Geography, and the American Gazette_.
+               <lb/>Of these, particularly the first he published several editions
+               <lb/>and abridgments. He also, in company with the Reverend
+               <pb n='129'/>
+               <lb/>Doctor Elijah Parrish, wrote and published the History of
+               <lb/>New England-and abridgments of it. He was a very
+               <lb/>industrious man; but his time was too much divided between
+               <lb/>his employment as a Clergyman, and that of a bookmaker,
+               <lb/>to be distinguished in either. He wrote in too much haste to write
+               <lb/>in a good style, or to state facts correctly. &quot;The School Geography,&quot;
+               <lb/>says Buckingham, &quot;was a popular book, till the appearance
+               <lb/>of Cummings&apos;s in 1813. More than four hundred thousand copies
+               <lb/>have been published. Doctor Morse also published a number of his
+               <lb/>occasional sermons. His principal object in writing for the press
+               <lb/>was to acquire property. Fame, the love of letters and of science,
+               <lb/>and the pleasure of diffusing knowlege were subservient to his
+               <lb/>love of money. Those who write books
+               <lb/>to acquire property seldom possess that patient spirit of research
+               <lb/>that is necessary to obtain the necessary and useful knowlege of
+               <lb/>facts and principles. His voluminous writings, were generally
+               <lb/>printed on paper of a mean quality, with old small types,
+               <lb/>much injured by use.</p>
+            <p><lb/>The conduct of Doctor Morse to Miss Hannah Adams, merits
+               <lb/>severe censure. She had written the history of New England, and
+               <lb/>had it printed in 1809, but realized little or no profit from its
+               <lb/>publication. As she had secured the copy right of her history, she
+               <lb/>contemplated publishing an abridgment of it for the use of
+               <lb/>schools; but to her sonrow; was informed that the doctor and the
+               <lb/>Revd Dr. Elijah Parrish had composed a rival work and contem=
+               <lb/>=plated publishing it _for the use of Schools_. This induced her to
+               <lb/>seek an explanation from Morse, and endeavor to ascertain
+               <lb/>whether he intended to enter into a ruinous competition
+               <lb/>with her. She says, that Morse informed her, &quot;That &apos;he
+               <lb/>did not think his work would interfere with mine.&apos; &quot;That&quot;
+               <lb/>&apos;he was perfectly willing, and wished to encourage the under=
+               <lb/>=taking.&apos; She adds, &apos;One of the instances of patronage I received
+               <pb n='130'/>
+               <lb/>from him was an offer, which I accepted, to take two in=
+               <lb/>=stead of one copy of my history, on condition that I would let
+               <lb/>him have them, a quarter of a dollar cheaper than I sold them
+               <lb/>to others.&quot; The 26th of September 1804, Dr. Morse wrote her, that &quot;it
+               <lb/>would be hardly proper, as our&apos;s is now published, for you to
+               <lb/>publish another of the some kind, at a less expense.&quot; In that letter
+               <lb/>he represented his partner, the Revd Dr. Parrish, as being opposed
+               <lb/>to her publishing an abridgment. She then wrote Parrish
+               <lb/>on the subject; who in reply wrote her, That he disclaimed all
+               <lb/>objection to her proposed abridgment. Beleiving those Reverend
+               <lb/>Doctors were sincere, in making these declarations, Miss Adams
+               <lb/>proceded in preparing her Abridgment for the Press; but, she adds,
+               <lb/>&quot;I soon found that Dr. Morse was _not true_ either to the _letter_ or
+               <lb/>to the _sprit_ of the assurances he had given.</p>
+            <p><lb/>After this Miss Adams making a visit to her friends in
+               <lb/>Salem and Beverly, called at Cushing and Appleton&apos;s book=
+               <lb/>=store, to engage them to take a number of her Abridgment;
+               <lb/>but they declined-saying, &quot;Doctor Morse had requested them
+               <lb/>to print a new edition of their _Compendious History_ at the
+               <lb/>reduced price of seventy five cents, at which it was then
+               <lb/>actually selling.&quot;</p>
+            <p><lb/>Doctor Morse was then receiving an annual profit
+               <lb/>of from fifteen hundred to two thousand dollars, from the
+               <lb/>sale of his other books. Not content with that liberal profit
+               <lb/>he sought to increase it by preventing the sale of Miss Adams&apos;
+               <lb/>Abridgment. His conduct, in relation to that unfortunate
+               <lb/>woman, exhibit a spirit of grovelling meanness,
+               <lb/>hypocrisy and avarice
+               <lb/>disgraceful to himself. It shows a want of judgement-an ignorance
+               <lb/>of human nature-of the character and manners of the world-
+               <lb/>and what is more-the depravity of his own heart.</p>
+            <pb n='131'/>
+            <p>
+               <lb/>His conduct excited such a spirit of indignation against him,
+               <lb/>that he thot his interests required him to name three men
+               <lb/>to whom he would submit the subject in controversy. To this
+               <lb/>Miss Adams agreed. The Arbitrators after hearing the parties
+               <lb/>made an award in her favor.</p>
+            <p><lb/>Doctor Morse, sometime after, wrote a letter to the Arbitrator
+               <lb/>stating_that he had made two offers of having an interview
+               <lb/>with Miss Adams_, and requesting their opinion if that
+               <lb/>was not a full compliance with their award? The
+               <lb/>arbitrators in their reply say,</p>
+            <p><lb/>&quot;You seem to intimate some doubt as to the meaning of
+               <lb/>our award. We cannot perceive that it is difficult to be
+               <lb/>understood; but if it is so, it arose from a desire to express
+               <lb/>our opinion in a manner that could not wound the
+               <lb/>feelings of you and your frend Doctor Parrish. We
+               <lb/>have made one attempt to explain it, and will now
+               <lb/>make another effort to render it as incapable of being
+               <lb/>misunderstood, as the nature of language permits. _We
+               <lb/>did mean to say_, That Doctors Morse and Parrish equita=
+               <lb/>=bly owed to Miss Adams a substantial and valuable
+               <lb/>recompence for their interference with her Work. We did not
+               <lb/>say it should be in money, because we thot it possible
+               <lb/>that an arrangement as to the sale of the books, and
+               <lb/>the disposition of the proceeds, might be agreed on be=
+               <lb/>=tween the parties, more satisfactory and beneficial. The
+               <lb/>form of compensation, as well as the amount, we left for the
+               <lb/>parties to adjust.&quot;</p>
+            <p><lb/>After this explanation, Dr Morse still refused to make any
+               <lb/>compensation for the injury he had done Miss Adams; but
+               <lb/>in August again addressed the Arbitrators, and they in October
+               <lb/>awarded her &quot;A substantial and valuable recompence.&quot; But
+               <pb n='132'/>
+               <lb/>he basely refused to comply with the deliberate judgment
+               <lb/>of gentlemen of his own selection.
+               <lb/>In Politics he was a zealous Federalist. He also was of the
+               <lb/>opinion, that the United States ought to be divided into two or more distinct and
+               <lb/>seperate Governments. Two of his letters written by himself,
+               <lb/>now lie before me. In one of them, dated November 16, 1803,
+               <lb/>he says, &quot;I have long been of the opinion that a division
+               <lb/>would become indispensable to the preservation of our dearest
+               <lb/>rights.&quot; In the other dated February 3, 1804 he says, &quot;I cannot
+               <lb/>but hope that New Hampshire, Massachusetts &amp; Connecticut
+               <lb/>will outride the storm that threatens the ruin of our country.
+               <lb/>If we were peaceably _seperated_ from the rest of the United
+               <lb/>States, with perhaps some other States united with us-and
+               <lb/>left to manage our affairs in our own way, I think we
+               <lb/>should do much better than we now do.&quot;</p>
+            <p><lb/>He married a Miss Breeze of New Jersey, a Grand-daughter
+               <lb/>of President Findley. An intelligent well informed woman.
+               <lb/>By her he had a number of children. His wife and three
+               <lb/>of his sons survived him.</p>
+            <p><lb/>Tho he was a man of great industry, yet from early life
+               <lb/>he had a feeble constitution; but by great care and attention,
+               <lb/>for many years he enjoyed a state of tolerable health.
+               <lb/>He died at New Haven, in Connecticut, the 8th of June
+               <lb/>1826, aged sixty five years.</p>
+         </div>
+      </body>
+  </text>
+</TEI>

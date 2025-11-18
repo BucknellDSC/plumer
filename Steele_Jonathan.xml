@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Steele, Jonathan</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="steele_jona" n="327-333" ana="1824">
+            <pb n='43|327'/>
+            <head>Jonathan Steele</head>
+            <p><lb/>Was a native of New Hampshire—but of Irish extraction. In
+               <lb/>early life he attended the town school; and, I think, at more mature
+               <lb/>age, an academy.</p>
+            <p><lb/>He read law with the late John Sullivan; and in November 1787,
+               <lb/>was admitted to the bar of the court of common pleas in the county
+               <lb/>of Rockingham.</p>
+            <p><lb/>Immediately after his admission he opened an office at Nottingham
+               <lb/>in the same state; but in a few months removed to Durham where
+               <lb/>he followed the business of his profession. As a lawyer he was above
+               <lb/>mediocrity. He acquired a knowlege of the general principles of law,
+               <lb/>and of the forms of proceeding. He persued his legal studies with
+               <lb/>avidity and success; but read little else. He was unacquainted with
+               <lb/>human nature, and the ways of the world. But he was assiduous</p>
+            <p><lb/>and scrupulously attentive to the business of his clients. As an advo=
+               <lb/>=cate he was clear and energetic, but was not a pleasant or eloquent
+               <lb/>speaker. Disgusted and tired with of the law, in the close of 1804 or
+               <pb n='44|328'/>
+               <lb/>early in 1805, he abandoned the profession—moved on to his farm
+               <lb/>and labored for some time with his hired men with great diligence
+               <lb/>and constancy—performing the hardest labor.</p>
+            <p><lb/>Soon after he was admitted to the bar, he married the only daughter
+               <lb/>of president Sullivan, with whom he read law. Her temper was not
+               <lb/>good—she was sullen, unsocial and singular—and being himself hasty
+               <lb/>and passionate, they lived unpleasantly. She survived him. He had several
+               <lb/>childen, two of whom outlived him, a son, and an amiable daughter. It
+               <lb/>may be truly said he was unfortunate in his family. His hopes was
+               <lb/>placed on his son Richard, who altogether disappointed his raised expecta=
+               <lb/>=tions. He gave him a good education, and made him a physician;
+               <lb/>but he became idle, dissipated, and a spend thrift. Soon after he com=
+               <lb/>=menced the practise of physic, he was involved in debt. His father
+               <lb/>paid considerable for him, but seeing no prospect of reformation, he
+               <lb/>suffered him to be committed to the common jail, and to remain
+               <lb/>there, untill he obtained his release by taking the poor debtors oath.
+               <lb/>It was with reluctance the father afterwards admitted him into his
+               <lb/>house; but in the course of a few months the son acquired a great ascen=
+               <lb/>=dency over the father.</p>
+            <p><lb/>The subject of this memoir was a man of a clear discriminating
+               <lb/>mind—of violent passions, and prejudices, and of a malignant tem=
+               <lb/>=per—which rendered him singular and ecentric. In all his measures
+               <lb/>he was ardent and violent. Whatever he did, he did all his might.
+               <lb/>His father in law, Sullivan, had an unfortunate quarrel with
+               <lb/>Judge Thompson and his family. The quarrel was violent and
+               <lb/>inveterate. Steele engaged in it with much acrimony and bitterness.
+               <lb/>For several years it engrossed his time and attention. He
+               <lb/>considered every man in the vicinity as his enemy, who did not
+               <lb/>take part with him in the controversy against Thompson.</p>
+            <p><lb/>As a politician, he was altenately a federalist and a repub=
+               <lb/>=lican. He was moderate with neither, but with each, in his turn,
+               <lb/>was a zealous, vehement, and bitter partizan. In 1814, he quar=
+               <lb/>=elled, contemned, and despised both of the two great political parties
+               <lb/>that then divided the nation. He was too capricious to be systematic.</p>
+            <p><lb/>At a time when he was a republican, a federal governor, Gilman,
+               <lb/>appointed him a justice of the peace, and the Secretary sent him his
+               <lb/>commission. Steele returned it to the governor, enclosed in a
+               <lb/>scornful, insolent letter.</p>
+            <pb n='45|329'/>
+            <p><lb/>In August 1802, he was nominated by the republicans as a
+               <lb/>candidate for representative to congress, but seeing no prospect of
+               <lb/>being elected, he was too proud and haughty to bear defeat. He public=
+               <lb/>=ly declined being a candidate, alleging that &quot;private considera=
+               <lb/>=tions induced him to decline.&quot; In 1804 he was chosen by the
+               <lb/>people as elector of president and vice president of the United States.</p>
+            <p><lb/>In 1805, the town of Durham elected him as their representative to
+               <lb/>the general court. His conduct in the legislature was not distin=
+               <lb/>=guished for prudence or moderation. At the close of his term he
+               <lb/>had much less influence in the house than at its commencement.
+               <lb/>As soon as his father in law, Sullivan, was qualified as judge
+               <lb/>of the United States district court in New Hampshire, he appointed
+               <lb/>Steele clerk of that court. This office he held during the life of Sul=
+               <lb/>=livan, and was afterwards re-appointed by judge Pickering.</p>
+            <p><lb/>Then Pickering was impeached and tried by the Senate of the
+               <lb/>United States. Steele attended at Washington as a witness against
+               <lb/>the judge. It was understood that he was desirous, in case Picker=
+               <lb/>=ing was removed, to be his successor. But that office was given
+               <lb/>to John Samuel Sherburne, then district attorney and another
+               <lb/>witness against Pickering. Steele was on the 24th of March 1804 appoined district attorney.
+               <lb/>He returned his commission to the secretary of state, accompani=
+               <lb/>=ed by a letter. After giving some reasons and evidence he added that he had
+               <lb/>been made &quot;a contributory instrument in creating vacancies,
+               <lb/>and a due regard to my reputation forbids me to profit by that at=
+               <lb/>=chievement.&quot; This he intended as a sarcasm upon the president
+               <lb/>for making the appointments, and a reproach upon Sherburne,
+               <lb/>whom he hated.</p>
+            <p><lb/>In 1810, there was a long, controversy between governor Smith
+               <lb/>and his council, upon the appointment of a judge of the
+               <lb/>superior court. The governor was a federalist, but a majority of
+               <lb/>the council were republicans. The governor was desirous of
+               <lb/>having a federal, and the council a republican judge. At that
+               <lb/>time, Steele was claimed by some of the partizans of both
+               <lb/>parties, tho, in fact, he was a federalist. The 19th of February,
+               <lb/>in that year, he was appointed judge. He had some good qua=
+               <lb/>=lifications for that office. His talents and legal information
+               <lb/>were superior to those of many at the bar. He had much prompt=
+               <lb/>=ness and decision of character. He accepted the office. His passions
+               <pb n='46|330'/>
+               <lb/>and prejudices, his irritable temper, and haughty unaccomoda=
+               <lb/>=ting manners, rendered him unpopular. He was dissatisfied
+               <lb/>with the judges with whom he was associated, disgusted with
+               <lb/>the duties of the office, and vexed with his own unpopularity.</p>
+            <p><lb/>In March 1812, he resolved to resign. In April he publicly announ=
+               <lb/>=ced his resolution; and on the 15th of June in that year he signed
+               <lb/>his resignation; but did not transmit it to the secretary&apos;s office,
+               <lb/>untill after the executive had adjourned their long June session.
+               <lb/>This occasioned a special session of the governor and council to ap=
+               <lb/>=point a successor. It is difficult to assign a satisfactory reason to
+               <lb/>justify his delay, and the expense it occasioned to the state.</p>
+            <p><lb/>The salaries of the judges of the superior court were paid quarterly
+               <lb/>by the state. A portion of those payments, however, were made
+               <lb/>to the judges by the clerk of that court, from fees received from the
+               <lb/>Suitors. It was the duty of the clerk to transmit to the Secretary an
+               <lb/>account of the amount paid each judge. The clerk neglected to
+               <lb/>make a report in due season; and in consequence of
+               <lb/>that neglect Steele received from the state treasury two
+               <lb/>hundred eighty eight dollars sixty six cents more than was
+               <lb/>due to him on account of his salary. At the November sessions
+               <lb/>the governor stated the fact to the legislature, they referred the subject to
+               <lb/>a committee, who reported that the treasurer should settle with the judge,
+               <lb/>which report was agreed to by both houses. In June 1813, the treasury
+               <lb/>informed the legislature that Steele declined paying the balance.
+               <lb/>The subject was again referred to another committee, who reported that
+               <lb/>he owed that sum—that his letter to the treasurer was written in terms
+               <lb/>which afford no evidence of urbanity or decorum; that by law he
+               <lb/>has no right to detain that sum—that if he has performed any
+               <lb/>extra service, it was due to the dignity of the legislature, and the reputation
+               <lb/>of the judge, that he should before them maintain the cha=
+               <lb/>=racter of a gentleman, state the ground of his claim to the money he
+               <lb/>retained in a decorous manner. They recommend that if he did not
+               <lb/>pay that sum before the first of Octobter the treasurer should prosecute
+               <lb/>him. The report was accepted, and a resolve passed to carry it into
+               <lb/>effect.</p>
+            <p><lb/>The proceedings of the legislature made him angry. The 3d of July 1813,
+               <lb/>he wrote an address to the people, which was published under his
+               <pb n='47|331'/>
+               <lb/>signature in the Portsmouth oracle of the 10th of that month. He
+               <lb/>accused the committee with being influenced by a spirit of bitterness
+               <lb/>against him; that the members of the legislature were highly polished;
+               <lb/>that they desired to make a purse from the fees paid by the suitors
+               <lb/>to the clerk; that he received from the clerk such sums as he pleased
+               <lb/>to give him, and considered the clerk, not himself, accountable for
+               <lb/>the money; that the _ingenious_ account account, presented to him
+               <lb/>by the the treasurer, contained notices of the _exact number of days_ he
+               <lb/>served with all the mercantile precision possible, and demanded
+               <lb/>from him a balance of two hundred eighty eight dollars and
+               <lb/>sixty six cents; and that the present and preceeding governor and
+               <lb/>members of the legislature supported this claim with a view to excite
+               <lb/>public prejudices against him, as they feared he might be a rival
+               <lb/>candidate for offices they sought.</p>
+            <p><lb/>The 29th of the same month he published a second address to the
+               <lb/>people, in reply to an anonymous publication. He accused the mem=
+               <lb/>=bers of the legislature, _with being less engaged about the punish=
+               <lb/>=ment of crimes, than in search of money_. The state commenced a
+               <lb/>suit against him, and on trial recovered judgment against him for
+               <lb/>the sum they demanded with cost; which he paid.</p>
+            <p><lb/>In August 1810, when he was judge of the superior court, he wrote
+               <lb/>an angry, insolent letter to the printer of the New Hampshire
+               <lb/>gazette, forbidding his sending that paper to him any longer. The
+               <lb/>printer published the letter with a severe reply, which excited
+               <lb/>some indignation against the judge.</p>
+            <p><lb/>In 1813 the courts of law being new modelled in New Hampshire,
+               <lb/>he was anxious to be appointed a judge of the circuit court of
+               <lb/>common pleas. The office was given to another man, which
+               <lb/>vexed him, and he published a letter abusing the governor
+               <lb/>and the legislature.</p>
+            <p><lb/>In 1814, mr Mitchel, a young gentleman who had read law
+               <lb/>with mr Steele and was one of his relatives, had one of his
+               <lb/>family sick, and was attended by doctor Steele. When the symp=
+               <lb/>=toms became alarming, Mitchel sent to Portsmouth for a
+               <lb/>physycian. This offended doctor Steele, who complained to his father.
+               <lb/>The judge immediately, wrote Mitchel, that unless he paid his note
+               <lb/>next morning, he would sue him and seize his furniture. Mitchel
+               <lb/>sent him the money.</p>
+            <pb n='48|332'/>
+            <p>
+               <lb/>In the second and third years of the war of 1812, the federalists
+               <lb/>and a great portion of the congregational clergymen, who were
+               <lb/>opposed to that war, combined to prevent travelling on sundays. Their
+               <lb/>object was to retard the operations of the military, and excite
+               <lb/>prejudices against the officers, soldiers, contractors, and mail car=
+               <lb/>=riers, and others who were obliged to travel on sundays. This
+               <lb/>was apparently the motive, for as soon as the war ceased their
+               <lb/>zeal against travelling on sundays ceased. In January 1815,
+               <lb/>Steele was appointed chairman of a numerous assembly in
+               <lb/>the county of Strafford, who met for the purpose of compelling people
+               <lb/>religiously to observe sundays. He engaged in this business with fervor,
+               <lb/>and zeal. As a majestrate he not only issued warrants and
+               <lb/>tried those who travelled on sundays, but personally stopped those
+               <lb/>who were peaceably travelling on those days. On one occasion he
+               <lb/>stopped a man in a sley, who urged him to let him pass, but he re=
+               <lb/>=fused. The traveller observed, his business required him to prosecute
+               <lb/>his journey, and he would submit to pay a fine rather than be
+               <lb/>detained till monday for trial, if he would release him. Steele
+               <lb/>replied pay me two dollars; the traveller handed him a ten dollar
+               <lb/>bank bill, and Steele gave him back eight, and permitted him to
+               <lb/>travel. Steele soon found he had given eight dollars of good money
+               <lb/>for ten which was counterfeit, which he lost. This was paying a tax
+               <lb/>on bigotry, superstition, and party spirit.</p>
+            <p><lb/>As to religion he was educated a presbyterian, but became a
+               <lb/>congregationalist. The congregational minister at Durham, mr
+               <lb/>Coe, being a son in law of the late judge Thompson, Steele in his quar=
+               <lb/>=rel with that family inlisted against the minister, withdrew
+               <lb/>his tax, attended the methodists and other sects, and took every
+               <lb/>method in his power to displace Coe. After mr Coe was dismissed,
+               <lb/>and another congregational minister settled in his place, Steele
+               <lb/>returned to that society again. He was such a zealous trinita=
+               <lb/>=rian, that he requested his minister not to admit a sectarian to
+               <lb/>defile the pulpit, intimating that if he did, he should withdraw
+               <lb/>his support. He afterwards left that society, for another cause, and
+               <lb/>attended the ministration of the Methodists.</p>
+            <p><lb/>He was a rigid economist—his frugality approached avarice.
+               <lb/>He was industrious and attentive to business. He had little sympathy
+               <lb/>for the poor, still less of public spirit. He was naturally and habitually
+               <lb/>unsocial, and averse to company, and his expenditures of course were small.</p>
+            <pb n='49|333'/>
+            <p>
+               <lb/>Tho the estate of his father in law was insolvent, he acquired pro=
+               <lb/>=perty by the settlement of it. By these means he obtained an
+               <lb/>estate worth thirty thousand dollars.</p>
+            <p><lb/>In 1819, the Selectmen of Durham taxed him for a considerable
+               <lb/>sum of money at interest, but less than what he actually had.
+               <lb/>He complained much of the tax, and requested the Selectmen to abate
+               <lb/>it, but they refused. In March 1820, he removed with his family,
+               <lb/>from Durham to Madbury, an adjoining town, where he remained
+               <lb/>untill the first of April, the time for taking inventories, and then
+               <lb/>returned to Durham. During the time he lived in Madbury, he
+               <lb/>prevailed upon a number of the inhabitants of that town, to make
+               <lb/>application to the legislature to annex such a part of Durham
+               <lb/>to Madbury as would include his farm and a few others. He wrote
+               <lb/>and signed a petition for that purpose; but before the June session of
+               <lb/>the legislature, the Selectmen of Madbury taxed him for the same
+               <lb/>sum as Durham had done the preceding year. He afterwards
+               <lb/>procured the petition, erased his name, and took an active
+               <lb/>part in opposing it. The petition, however was preferred; and
+               <lb/>on a hearing before the committee, the agent perceiving they
+               <lb/>were strongly inclined against it, observed—Tho the tools from
+               <lb/>Durham were _keen_, the _steel_ was of _a bad quality_, he therefore
+               <lb/>requested liberty to withdraw the papers.</p>
+            <p><lb/>After this event he took measures to sell his property, intending
+               <lb/>to move out of the state, but could not dispose of it to his mind.
+               <lb/>To make himself happy, he thot a change of place more necessary
+               <lb/>than a change of _himself_.</p>
+            <p><lb/>He read little, and studiously avoided society. His mind
+               <lb/>was soured against man, whom he considered not only
+               <lb/>wicked, but individually hostile to him. His time and
+               <lb/>attention was devoted to himself. His passions and ill temper
+               <lb/>kept him in a state of continual irritation. The more he thot
+               <lb/>of himself, and the more critically he examined the state of his
+               <lb/>mind, the more he was dissatisfied with himself. Tho his con=
+               <lb/>=stitution was naturally strong and robust, his restless disposi=
+               <lb/>=tion, and fretful temper, impaired his health, and eventually
+               <lb/>wasted and destroyed his life.</p>
+            <p><lb/>He died on the third of September 1824, aged sixty four years.
+               </p></div>
+      </body>
+  </text>
+</TEI>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Orcott, Samuel</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="orcott" n="412" ana="1826">
+            <pb n='127'/>
+            <head>Samuel Orcott</head>
+            <p><lb/>Was an officer in the American Revolutionary army. He re=
+               <lb/>=tained his mental faculties unimpaired, untill within a short
+               <lb/>time of his decease. He narrated the occurrences of his early life,
+               <lb/>and events of the Revolution, with great delight. He died
+               <lb/>at Randolph in Vermont in February 1826, aged ninty
+               <lb/>six years. 
+            </p>
+         </div>
+      </body>
+  </text>
+</TEI>

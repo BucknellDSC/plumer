@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>Kirkland, John Thornton</title>
+				<respStmt>
+					<name>Michael Drexler</name>
+					<resp>Principal Investigator</resp>
+				</respStmt>
+				<respStmt>
+					<name>Diane Jakacki</name>
+					<resp>Project Manager</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<p>William Plumer Biographies Project</p>
+			</publicationStmt>
+			<sourceDesc>
+				<p>New Hampshire Historical Society</p>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div>
+				<pb n='621'/>
+				<fw>John Thornton Kirkland</fw>
+				<p>
+					<lb/>Was the twin son of the Revd Samuel Kirkland, a mision=
+					<lb/>=nary to the Oneida tribe of Indians, and was born at
+					<lb/>Herkimer in the County of Herkimer in New York, on the
+					<lb/>7th of August 1770. In 1772 his father with his family removed
+					<lb/>to Stockbridge in Massachusetts, then a frontier town. This vil=
+					<lb/>=lage afforded very small means for the education of children,
+					<lb/>but his mother, who was a woman of distinguished talents,
+					<lb/>by her unweaned attention, in a great measure supplement=
+					<lb/>=ed the deficiency. Therfore early discovered a taste for reading,
+					<lb/>and preferred a book to teh company of children of his own age.
+				</p>
+				<p>
+					<lb/>In early life he was fond of reading, and in March 1784,
+					<lb/>at the age of twelve he was removed to Andover, and
+					<lb/>placed under teh tuition of the late Dr. Eliphalt Pear=
+					<lb/>son at Phillips Academy in that town. The father not
+					<lb/>having the means of supporting him at the academy, Mr
+					<lb/>Phillips, the late Lieutenant Governor of Massachusetts, received
+					<lb/>him into his house and boarded him gratis.
+				</p>
+				<p>
+					<lb/>After spending two years at that academy, on the 4th of April
+					<lb/>1786, he was admitted into the Freshman Class at Harvard
+					<lb/>University, in an advanced standing, by paying into the trea=
+					<lb/>=sury of that institution, eleven pounds five shillings, being the
+					<lb/>lowest sum required by law.
+				</p>
+				<p>
+					<lb/>In the winter vacation of 1787, being then a junior and only
+					<lb/>sixteen years of age, instead of going to keep school, as was his
+					<lb/>first intention, he inlisted as a volunteer for thirty days in
+					<lb/>General Lincoln's army, which was raised to suppress Shay's 
+					<lb/>injunction. After a brief and successful campaign he returned
+				</p>
+				<fw>[April 21, 1841]</fw>
+				<pb n='622'/>
+					<fw>John Thornton Kirkland.</fw>
+					<p>
+						<lb facs='#facs_1_l_3' n='N004'/>to his studies in the University.
+				</p>
+				<p>
+					<lb facs='#facs_1_l_4' n='N005'/>He was highly respected by his class, and all who knew him for
+					<lb facs='#facs_1_l_5' n='N006'/>his moral habits, the delicacy of his taste, sagacity, amiable dis=
+					<lb facs='#facs_1_l_6' n='N007'/>=position, and literary acquirements beyond his age; and
+					<lb facs='#facs_1_l_7' n='N008'/>particularly for his facility in the Latin and Metaphysical
+					<lb facs='#facs_1_l_8' n='N009'/>acquirements. But in the Autumn of 1789, writing concerning
+					<lb facs='#facs_1_l_9' n='N010'/>his conduct at College, he censures himself for not having per=
+					<lb facs='#facs_1_l_10' n='N011'/>=sued his studies with that order, method and constancy he
+					<lb facs='#facs_1_l_11' n='N012'/>ought to have done. Previous to the foregoing declaration
+					<lb facs='#facs_1_l_12' n='N013'/>he graduated that year, at the age of nineteen, with
+					<lb facs='#facs_1_l_13' n='N014'/>distinguished honor.
+				</p>
+				<p>
+					<lb facs='#facs_1_l_39' n='N001'/>Immediately after the Commencement he returned to Andover,
+					<lb facs='#facs_1_l_40' n='N002'/>where he spent a year as an Assistant in the Academy. He had
+					<lb facs='#facs_1_l_41' n='N003'/>not then decided, whether his future profession should be that of a Lawyer
+					<lb facs='#facs_1_l_37' n='N004'/>or Divine.
+				</p>
+				<p>
+					<lb facs='#facs_1_l_38' n='N001'/>
+					<lb facs='#facs_1_l_42' n='N002'/>In July 1790 he left Andover, and made a visit to his widowed
+					<lb facs='#facs_1_l_43' n='N003'/>father at Stockbridge. There he studied Divinity for some time with
+					<lb facs='#facs_1_l_44' n='N004'/>the Revd Dr Stephen West, whose high Hopkinsian tenets he did
+					<lb facs='#facs_1_l_45' n='N005'/>not approve. During this visit he made some Observations
+					<lb facs='#facs_1_l_46' n='N006'/>on the state of the Oneida Indians, which he recorded a few years
+					<lb facs='#facs_1_l_47' n='N007'/>after, in a Memoir, published in the Collections of the Massachu=
+					<lb facs='#facs_1_l_48' n='N008'/>=setts Historical Soctety. Returning to Cambridge, he devoted
+					<lb facs='#facs_1_l_49' n='N009'/>himself to the study of theology, and in 1792, was appointed tutor
+					<lb facs='#facs_1_l_50' n='N010'/>in the branches of Logic and Intellectual Phylosophy, which
+					<lb facs='#facs_1_l_51' n='N011'/>office he pertained two years with distinguished honor to himself,
+					<lb facs='#facs_1_l_52' n='N012'/>and to the great satisfaction of both the government and students
+					<lb facs='#facs_1_l_53' n='N013'/>of the University. They who were connected with him at this
+					<lb facs='#facs_1_l_54' n='N014'/>time, either as Associates or Pupils testify that his instuctions
+					<lb facs='#facs_1_l_55' n='N015'/>were singularly valued, that his abilities had already come to
+					<lb facs='#facs_1_l_56' n='N016'/>be acknowleged as eminent, and that his character, attainments
+					<lb facs='#facs_1_l_57' n='N017'/>and manners conciliated a confidence and attachment, which
+					<lb facs='#facs_1_l_58' n='N018'/>were an earnest of the rich harvest of good men&apos;s respect &amp; love,
+					<lb facs='#facs_1_l_59' n='N019'/>to be received by him in after years. The sciences in which he				
+				</p>
+					<fw>[April 21, 1841]</fw>
+
+				<pb n='623'/>
+				<p>
+					<fw>John Thornton Kirkland.</fw>
+					<lb facs='#facs_2_l_5' n='N004'/>gave instructions were congenial to his taste, and to the consti=
+					<lb facs='#facs_2_l_6' n='N005'/>=tution and habits of his mind; and he taught them with
+					<lb facs='#facs_2_l_7' n='N006'/>a corresponding zeal, quickened by his kind interest for the welfare
+					<lb facs='#facs_2_l_8' n='N007'/>and improvement of the rising hopes of Society. His familiar
+					<lb facs='#facs_2_l_9' n='N008'/>lectures on the successive subjects of inquiry are represented as
+					<lb facs='#facs_2_l_10' n='N009'/>having been instructive and engaging to an extraordinary
+					<lb facs='#facs_2_l' n='N010'/>The 23rd of August 1783, he preached for the first time as a
+					<lb facs='#facs_2_l_41' n='N011'/>degree.&quot;
+				</p>
+				<p>
+					<lb facs='#facs_2_l_42' n='N001'/>The 23rd of August 1783, he preached for the first time as a
+					<lb facs='#facs_2_l_43' n='N002'/>candidate for the ministry in Brattle Street Church in Boston,
+					<lb facs='#facs_2_l_44' n='N003'/>sometimes called the New South Church. The 13th of October
+					<lb facs='#facs_2_l_45' n='N004'/>following the Society recommended the Church to invite
+					<lb facs='#facs_2_l_46' n='N005'/>him to become their pastor; and ten days after the Church
+					<lb facs='#facs_2_l_47' n='N006'/>unanimously complied with their request. The first day of
+					<lb facs='#facs_2_l_48' n='N007'/>December in that year, he accepted their invitation, and
+					<lb facs='#facs_2_l_39' n='N008'/>the 5th of February 1794 was ordained their pastor.
+				</p>
+				<p>
+					<lb facs='#facs_2_l_12' n='N001'/>
+					<lb facs='#facs_2_l_13' n='N002'/>As a Clergyman he was much distinguished. His theo=
+					<lb facs='#facs_2_l_14' n='N003'/>=logical opinions were of the liberal school; and he introduced
+					<lb facs='#facs_2_l_15' n='N004'/>an improved style of preaching into the Congregational churches.
+					<lb facs='#facs_2_l_16' n='N005'/>He discussed difficult questions in morals with great propri=
+					<lb facs='#facs_2_l_17' n='N006'/>=ety, and with deep practical views of human life and
+					<lb facs='#facs_2_l_18' n='N007'/>society. The purity, precision, and terseness of his style was
+					<lb facs='#facs_2_l_19' n='N008'/>admirable. He composed his sermons with care and attention.
+					<lb facs='#facs_2_l_20' n='N009'/>They contained sound reasoning-in elegant, animated lan=
+					<lb facs='#facs_2_l_21' n='N010'/>=guage. During a number of years, he was in the habit of
+					<lb facs='#facs_2_l_22' n='N011'/>writing sermons to meet the various circumstances of human
+					<lb facs='#facs_2_l_1' n='N012'/>He took a deep interest in the concerns of all his parishi=
+					<lb facs='#facs_2_l_23' n='N013'/>life.
+				</p>
+				<p>
+					<lb facs='#facs_2_l_11' n='N001'/>He took a deep interest in the concerns of all his parishi=
+					<lb facs='#facs_2_l_24' n='N002'/>=oners, which gave him access and influence over their minds.
+					<lb facs='#facs_2_l_25' n='N003'/>In his church and congregation there were some of the most
+					<lb facs='#facs_2_l_26' n='N004'/>distinguished and learned men who then lived in Massa=
+					<lb facs='#facs_2_l_27' n='N005'/>=chusetts. The reverend Alexander Young, speaking of Doctor
+					<lb facs='#facs_2_l_28' n='N006'/>Kirkland says, &quot;I never met with a man whe in social in=
+					<lb facs='#facs_2_l_29' n='N007'/>=tercourse said so many things worthy to be remembered, and made
+					<lb facs='#facs_2_l_30' n='N008'/>so many remarks that you could not forget. His conversation was
+				</p>
+					<fw>[April 22, 1841]</fw>
+				<pb n='624'/>
+					<fw>John Thornton Kirkland.</fw>
+				<p>
+					<lb facs='#facs_3_l_5' n='N004'/>a succession of aphorisms, maxims, general remarks. —
+					<lb facs='#facs_3_l_6' n='N005'/>&quot;He always spoke from a crowded and overflowing mind.
+					<lb facs='#facs_3_l_7' n='N006'/>Alltho he said so much, you felt that there was much more
+					<lb facs='#facs_3_l_8' n='N007'/>unsaid. He poured himself forth in a full stream of that which
+					<lb facs='#facs_3_l_9' n='N008'/>evidently flowed from a living inexhaustible fountain. Chief
+					<lb facs='#facs_3_l_10' n='N009'/>Jutice Parsons used to say that Doctor Kirkland put more thot
+					<lb facs='#facs_3_l' n='N010'/>into one sermon than other Ministers into five.&quot;
+				</p>
+				<p>
+					<lb facs='#facs_3_l_35' n='N001'/>
+					<lb facs='#facs_3_l_36' n='N002'/>Speaking of him as a man of letters Doctor Young says &quot;I
+					<lb facs='#facs_3_l_37' n='N003'/>am ready to admit that he was not a very profound student. His
+					<lb facs='#facs_3_l_38' n='N004'/>stock of erudition was not large. His reading had not been
+					<lb facs='#facs_3_l_39' n='N005'/>systematic, but desultory. He was rather a general scholar,
+					<lb facs='#facs_3_l_40' n='N006'/>than deeply versed in any particular department. He had
+					<lb facs='#facs_3_l_41' n='N007'/>gleaned from a wide field, and gathered fruits &amp; flavors
+					<lb facs='#facs_3_l_42' n='N008'/>from the whole circuit of elegant learning, but he had
+					<lb facs='#facs_3_l_43' n='N009'/>never digged down into any dark mine of Science or
+					<lb facs='#facs_3_l_44' n='N010'/>letters. He loved the light and the sunshine of learning. He was
+					<lb facs='#facs_3_l_45' n='N011'/>not a proficient in any of the natural and exact sciences, nor
+					<lb facs='#facs_3_l_46' n='N012'/>an adept in abstruse philosophy. He was not a mere Meta=
+					<lb facs='#facs_3_l_47' n='N013'/>=physician, a logic-mill, or a calculating machine. He was
+					<lb facs='#facs_3_l_48' n='N014'/>no Antiquary or geologist, no pedant or literary drudge. But
+					<lb facs='#facs_3_l_49' n='N015'/>he was something more than these—Something far higher
+					<lb facs='#facs_3_l_50' n='N016'/>and better. He knew as much of every subject as it became
+					<lb facs='#facs_3_l_51' n='N017'/>a Christian preacher and gentleman to know. But no single
+					<lb facs='#facs_3_l_52' n='N018'/>subject had engrossed his attention, and monopolized his
+					<lb facs='#facs_3_l_53' n='N019'/>thots, and narrowed and cramped his mind.&quot;
+				</p>
+				<p>
+					<lb facs='#facs_3_l_1' n='N001'/>In 1802, when he was in his thirty second year, he received from
+					<lb facs='#facs_3_l_11' n='N002'/>Princeton College the honorary degee of Doctor in Divinity.
+					<lb facs='#facs_3_l_12' n='N003'/>And in September 1810, Brown College conferred on him
+					<lb facs='#facs_3_l_13' n='N004'/>the degree of Doctor of Laws.
+				</p>
+				<p>
+					<lb facs='#facs_3_l_14' n='N001'/>The 7th of August 1810 the Corporation of Harvard</p>
+					<fw>[April 21, 1841]</fw>
+				<pb n='625'/>
+					<fw>John Thornton Kirkland.</fw>
+					<p>
+					<lb facs='#facs_4_l_5' n='N004'/>University, elected him President of that University. The
+					<lb facs='#facs_4_l_6' n='N005'/>22nd of that month the Board of Overseers confirmed
+					<lb facs='#facs_4_l_7' n='N006'/>that election. Soon after this he applied to the Church
+					<lb facs='#facs_4_l_8' n='N007'/>and Congregation of which he was pastor, for their consent
+					<lb facs='#facs_4_l_9' n='N008'/>to dissolve the contract which subsisted between them.
+					<lb facs='#facs_4_l_10' n='N009'/>He had for more than sixteen years been their Pastor,
+					<lb facs='#facs_4_l_11' n='N010'/>where he had maintained a high character, but
+					<lb facs='#facs_4_l_12' n='N011'/>they granted his request. He accepted the office of
+					<lb facs='#facs_4_l_13' n='N012'/>President; and the 14 of November 1810, was inaugu=
+					<lb facs='#facs_4_l_14' n='N013'/>=rated into it. Palfrey says, &quot;He used to say that
+					<lb facs='#facs_4_l_15' n='N014'/>he was elected to the Pesidency, not for what he had
+					<lb facs='#facs_4_l' n='N015'/>done, but for what it was supposed he could do.&quot;
+				</p>
+				<p>
+					<lb facs='#facs_4_l_1' n='N001'/>
+					<lb facs='#facs_4_l_16' n='N002'/>His successor, Josiah Quincy says, &quot;The early period of
+					<lb facs='#facs_4_l_17' n='N003'/>of the administration of President Kirkland was pre=
+					<lb facs='#facs_4_l_18' n='N004'/>=eminently distinguished for bold, original, and in
+					<lb facs='#facs_4_l_19' n='N005'/>many respects, successful endeavors to elevate the
+					<lb facs='#facs_4_l_20' n='N006'/>standard of Education in the University, and to extend
+					<lb facs='#facs_4_l_21' n='N007'/>the means of instruction, and multiply accomoda=
+					<lb facs='#facs_4_l_22' n='N008'/>=tions in every department. His temper was mild
+					<lb facs='#facs_4_l_23' n='N009'/>and unruffled — he was pati=
+					<lb facs='#facs_4_l_24' n='N010'/>=ent and endowed with great self-possession. His dignity
+					<lb facs='#facs_4_l_25' n='N011'/>was natural and unassuming. He very soon discovered the
+					<lb facs='#facs_4_l_26' n='N012'/>peculiarities of individual characters, and promptly accomo=
+					<lb facs='#facs_4_l_27' n='N013'/>=dated himself to them. He never failed to recognize the coun=
+					<lb facs='#facs_4_l_28' n='N014'/>=tenance of a student and to address him by name.&quot; The
+					<lb facs='#facs_4_l_29' n='N015'/>scholars found in him a friend, in whom they confided. &quot;He shared
+					<lb facs='#facs_4_l_30' n='N016'/>his last dollar with the poor Cambridge scholar.&quot; During the
+					<lb facs='#facs_4_l_31' n='N017'/>term of his Presidency the number of students encreased, and
+					<lb facs='#facs_4_l_32' n='N018'/>also, the contributions to the university in about an equal ratio.
+					<lb facs='#facs_4_l_33' n='N019'/>&quot;As far, it would seem, as man could be, the Pesident was
+				</p>
+					<fw>[April 23 1841]</fw>
+
+				<pb n='626'/>
+
+					<fw>John Thornton Kirkland.</fw>
+					<p>
+						<lb facs='#facs_5_l_3' n='N004'/>free from selfishness. This disinterestedness was alike ma=
+					<lb facs='#facs_5_l_4' n='N005'/>=nifest in every form that can be named. He had no love
+					<lb facs='#facs_5_l_5' n='N006'/>of gain, none of advancement, none of display; and if
+					<lb facs='#facs_5_l_6' n='N007'/>he had love of ease, he constantly denied it indulgence. Hence
+					<lb facs='#facs_5_l_7' n='N008'/>came the singular naturalness of his character. There was
+					<lb facs='#facs_5_l_8' n='N009'/>no consciousness to perplex and disable himself, and among
+					<lb facs='#facs_5_l_9' n='N010'/>the beholders with the artifices by which affecta=
+					<lb facs='#facs_5_l_10' n='N011'/>=tion applies for esteem and applause. There was no part
+					<lb facs='#facs_5_l_11' n='N012'/>to act, and therefore the part which the moment required was
+					<lb facs='#facs_5_l_12' n='N013'/>acted freely and well.
+					<lb facs='#facs_5_l_13' n='N014'/>There was no thot of exhibition, and therefore the
+					<lb facs='#facs_5_l_14' n='N015'/>faculties always wrought with their whole, easy, unembaras=
+					<lb facs='#facs_5_l_15' n='N016'/>=sed, graceful power. Hence too it was, that, while there
+					<lb facs='#facs_5_l_16' n='N017'/>was no parade of courage, nothing was ever done, or left
+					<lb facs='#facs_5_l_17' n='N018'/>undone, under the slightest influence of fear, calculati=
+					<lb facs='#facs_5_l_18' n='N019'/>=ons of personal consequences, bad or good, is a thing, which they
+					<lb facs='#facs_5_l_19' n='N020'/>who knew the President, do not think of dictating any part of
+					<lb facs='#facs_5_l_20' n='N021'/>his course; and this perfect disembarrassment from the pursuit of
+					<lb facs='#facs_5_l_21' n='N022'/>personal objects, in a man high in public station, maybe thot
+					<lb facs='#facs_5_l_22' n='N023'/>inself seeking days, a quality the more attractive for its rareness,
+					<lb facs='#facs_5_l_23' n='N024'/>and for its use, as an example.
+				</p>
+				<p>
+					<lb facs='#facs_5_l_34' n='N001'/>&quot;To a man so disinterested, it was of course, all the easier to be
+					<lb facs='#facs_5_l_35' n='N002'/>actively benevolent. Through its steadiness, &amp; its study of ocassions
+					<lb facs='#facs_5_l_36' n='N003'/>and means, his benevolence was seen to be a principle. In its
+					<lb facs='#facs_5_l_37' n='N004'/>promptness, ease, and universality, it looked rather like instinct.
+					<lb facs='#facs_5_l_38' n='N005'/>To say that he was a liberal giver, is to say what is consistent with
+					<lb facs='#facs_5_l_39' n='N006'/>the rest, but every way less remarkable.&quot; <note>(1) John Palfrey</note>
+				</p>
+				<p>
+					<lb facs='#facs_5_l_40' n='N001'/>Before I proceed further, in narrating his conduct and charac=
+					<lb facs='#facs_5_l_41' n='N002'/>=ter as President of Harvard University, it may be proper to
+				</p>
+					<fw>[April 24, 1841]</fw>
+				
+				<pb n='627'/>
+
+					<fw>John Thornton Kirkland.</fw>
+				<p>
+					<lb facs='#facs_6_l_3' n='N004'/>recur to anterior, and perhaps some subsequent events. He
+					<lb facs='#facs_6_l_4' n='N005'/>was early chosen a fellow of the American Academy of Arts and
+					<lb facs='#facs_6_l_5' n='N006'/>Sciences, and for several years was its Vice President. He was
+					<lb facs='#facs_6_l_6' n='N007'/>also an early Member and Fellow of the Massachusetts Histo=
+					<lb facs='#facs_6_l_7' n='N008'/>=rical Society. He was a Member of that Society as early
+					<lb facs='#facs_6_l_8' n='N009'/>as the year 1798, and probably earlier.
+				</p>
+				<p>
+					<lb facs='#facs_6_l_39' n='N001'/>As a writer his style and composition was elegant. &quot;He thot
+					<lb facs='#facs_6_l_40' n='N002'/>with precision and point, and could not, therefore, acquiess in a
+					<lb facs='#facs_6_l_41' n='N003'/>cold public style. But he had an aversion to publishing his
+					<lb facs='#facs_6_l_42' n='N004'/>writings. It was difficult to prevail upon him to publish a few
+					<lb facs='#facs_6_l_43' n='N005'/>occasional sermons. In 1795, he published an artillery semon;
+					<lb facs='#facs_6_l_44' n='N006'/>and in 1798, a sermon delivered on the Annual Fast; and on
+					<lb facs='#facs_6_l_45' n='N007'/>the interment of the late Revd doctor Belknap; and the same
+					<lb facs='#facs_6_l_46' n='N008'/>year an Oration delivered before the Phi Beta Kappa So=
+					<lb facs='#facs_6_l_47' n='N009'/>=ciety. A discourse on the death of Washington delivered early
+					<lb facs='#facs_6_l_48' n='N010'/>in 1800. An Ordination sermon; and an advocate to the charitable Fire Socie=
+					<lb facs='#facs_6_l_49' n='N011'/>=ty in 1801. He wrote and delivered, at the request of the
+					<lb facs='#facs_6_l_50' n='N012'/>American Academy of Arts and Sciences, A Memoir of John
+					<lb facs='#facs_6_l_51' n='N013'/>Adams and Thomas Jefferson. He wrote the biography of
+					<lb facs='#facs_6_l_52' n='N014'/>Fisher Ames, which was prefixed to the Works of that distin=
+					<lb facs='#facs_6_l_38' n='N015'/>=guished statesman, published in 1809.
+					<lb facs='#facs_6_l_23' n='N016'/>
+				</p>
+				<p>
+					<lb facs='#facs_6_l_11' n='N001'/>
+					<lb facs='#facs_6_l_12' n='N002'/>Dr Kirkland was one of the first and principal men who
+					<lb facs='#facs_6_l_13' n='N003'/>formed and wrote for the &quot;Monthly Anthology and Boston
+					<lb facs='#facs_6_l_14' n='N004'/>Review.&quot; In November 1803, the first volume of that work was
+					<lb facs='#facs_6_l_15' n='N005'/>commenced; and the tenth and last volume was completed
+					<lb facs='#facs_6_l_16' n='N006'/>in June 1811. Several Essays, articles of biography, and other
+					<lb facs='#facs_6_l_17' n='N007'/>communications from his pen were published in the Port
+					<lb facs='#facs_6_l_18' n='N008'/>Folio, General Repository, Christian Disciple, Christian
+					<lb facs='#facs_6_l_19' n='N009'/>Examiner, the Collections of the Massachusetts Historical
+					<lb facs='#facs_6_l_20' n='N010'/>Society, and the Transactions of the American Academy
+					<lb facs='#facs_6_l_10' n='N011'/>of Arts and Sciences.
+				</p>
+				<p>
+					<lb facs='#facs_6_l_21' n='N002'/>The 15th of April 1827, Doctor Kirkland for the last time preached
+				</p>	
+				<fw>[April 24, 1841]</fw>
+				
+				<pb n='628'/>
+
+					<fw>John Thornton Kirkland.</fw>
+					<p>
+						<lb facs='#facs_7_l_4' n='N004'/>to the Church in Boston of which he had been pastor. 
+					<lb facs='#facs_7_l_5' n='N005'/>&quot;In the Autumn of 1827, the health of President Kirkland
+					<lb facs='#facs_7_l_6' n='N006'/>was severely assailed by Paralysis, which for a short time
+					<lb facs='#facs_7_l_7' n='N007'/>disqualified him for the performance of his official duties.
+					<lb facs='#facs_7_l_8' n='N008'/>Altho, in a degree, his health was restored, the elasticty
+					<lb facs='#facs_7_l_9' n='N009'/>and vigor of his mind did not return, his own confidence
+					<lb facs='#facs_7_l_10' n='N010'/>in his powers began to be impaired, and a natural wish arose
+					<lb facs='#facs_7_l_11' n='N011'/>to be releived from the responsibilities of his official stations
+					<lb facs='#facs_7_l_12' n='N012'/>and to seek more perfect restoration in travel and change of
+					<lb facs='#facs_7_l_13' n='N013'/>scene and of climate. In April 1828, he transmitted a letter
+					<lb facs='#facs_7_l_14' n='N014'/>resigning the office of President to the Corporation, who there=
+					<lb facs='#facs_7_l' n='N015'/>=upon,
+				</p>
+				<p>
+					<lb facs='#facs_7_l_38' n='N001'/>&quot;Voted, That in accepting the resignation of the President, the
+					<lb facs='#facs_7_l_39' n='N002'/>board express their full sense of all the benefits conferred by
+					<lb facs='#facs_7_l_40' n='N003'/>him on the institution over which he has presided for so many
+					<lb facs='#facs_7_l_41' n='N004'/>years with singular dignity and mildness, highly raising
+					<lb facs='#facs_7_l_42' n='N005'/>its reputation and increasing its usefulness by his splendid
+					<lb facs='#facs_7_l_43' n='N006'/>talents and accomplishments, his patenal care, and his faithful
+					<lb facs='#facs_7_l_44' n='N007'/>services.
+				</p>
+				<p>
+					<lb facs='#facs_7_l_15' n='N001'/>&quot;Voted, That the Secretary be requested to transmit to the Revd
+					<lb facs='#facs_7_l_16' n='N002'/>Dr Kirkland a copy of the foregoing vote, with an expression
+					<lb facs='#facs_7_l_17' n='N003'/>of the earnest wishes of the board for his future health and
+					<lb facs='#facs_7_l_18' n='N004'/>happiness.
+				</p>
+				<p>
+					<lb facs='#facs_7_l_30' n='N001'/>&quot;Voted, That the salary of the President be paid up to the
+					<lb facs='#facs_7_l_31' n='N002'/>next Commencement.
+				</p>
+				<p>
+					<lb facs='#facs_7_l_32' n='N001'/>&quot;Whereas there is an unliquidated account existing
+					<lb facs='#facs_7_l_33' n='N002'/>between the Pesident and the Corporation, and as it is
+					<lb facs='#facs_7_l_34' n='N003'/>desirable that the same should be adjusted upon principles
+					<lb facs='#facs_7_l_35' n='N004'/>of equity, and to the mutual justification of both parties,
+					<lb facs='#facs_7_l_36' n='N005'/>Voted, That the further sum of two thousand dollars, be,
+					<lb facs='#facs_7_l_37' n='N006'/>and the same is hereby, allowed to the President in full
+					<lb facs='#facs_7_l_45' n='N007'/>of such account, and as a final settlement thereof, the said
+					<lb facs='#facs_7_l_46' n='N008'/>sum to be paid to the President upon his giving a release
+				</p>	
+				<fw>[April 24, 1841]</fw>
+				
+				<pb n='629'/>
+
+					<fw>John Thornton Kirkland.</fw>
+				<p>
+					<lb facs='#facs_8_l_3' n='N004'/>of all claims and demands whatever against the Corpo=
+					<lb facs='#facs_8_l_4' n='N005'/>=ration.
+				</p>
+				<p>
+					<lb facs='#facs_8_l_35' n='N001'/>&quot;When Dr. Kirkland&apos;s resignation was communicated to
+					<lb facs='#facs_8_l_36' n='N002'/>the Overseers, they passed the following resolve, &apos;That this
+					<lb facs='#facs_8_l_37' n='N003'/>Board have a deep and grateful sense of the benefits which
+					<lb facs='#facs_8_l_38' n='N004'/>Religion and Learning have derived from his distin=
+					<lb facs='#facs_8_l_39' n='N005'/>=guished talents, his beneficient virtues, and his unwearied
+					<lb facs='#facs_8_l_40' n='N006'/>zeal in diffusing the advantages of Education and promo=
+					<lb facs='#facs_8_l_41' n='N007'/>=ting the welfare of the University over which he so long
+					<lb facs='#facs_8_l_42' n='N008'/>presided.&apos;
+				</p>
+				<p>
+					<lb facs='#facs_8_l_43' n='N001'/>&quot;Dr Kirkland will ever be present to the affections of his friends,
+					<lb facs='#facs_8_l_44' n='N002'/>by their remembrance of the many qualties which endeared
+					<lb facs='#facs_8_l_45' n='N003'/>him as a man, a public officer, and an associate. Possessing
+					<lb facs='#facs_8_l_46' n='N004'/>talents of a high order, which he had diligently cultivated,
+					<lb facs='#facs_8_l_47' n='N005'/>enjoying the friendship and confidence of many of the most
+					<lb facs='#facs_8_l_48' n='N006'/>influential and eminent men among their contemporaries,
+					<lb facs='#facs_8_l_49' n='N007'/>combining great sagacity with great knowlege of human na=
+					<lb facs='#facs_8_l_50' n='N008'/>=ture, he conducted the Seminary for a succession
+					<lb facs='#facs_8_l_51' n='N009'/>of years prosperously and with great popularity. Under his
+					<lb facs='#facs_8_l_52' n='N010'/>auspices, the standing necessary for obtaining admission to its
+					<lb facs='#facs_8_l_53' n='N011'/>priveleges was raised, its literary character elevated, the
+					<lb facs='#facs_8_l_54' n='N012'/>general sphere of its usefulness extended, and those great
+					<lb facs='#facs_8_l_55' n='N013'/>improvements were effected, which have been already
+					<lb facs='#facs_8_l_56' n='N014'/>the subject of notice and commendation. By those who
+					<lb facs='#facs_8_l_57' n='N015'/>enjoyed the benefit of his authority and care, and by those
+					<lb facs='#facs_8_l_58' n='N016'/>intimately connected with him in official duties, he is remem=
+					<lb facs='#facs_8_l_59' n='N017'/>=bered with an affection and respect due to his virtues and ta=
+					<lb facs='#facs_8_l_60' n='N018'/>=lents; and when his day of life had passed, the Alumni who had
+					<lb facs='#facs_8_l_61' n='N019'/>been educated under his care gathered around his tomb to pay
+					<lb facs='#facs_8_l_62' n='N020'/>their tribute of gratitude and respect to his memory and fame.&quot; <note>(2) Josiah Quincy.</note>
+					</p>
+				<fw>[April 25, 1841]</fw>
+				
+				<pb n='630'/>
+
+					<fw>John Thorton Kirkland. </fw>
+					<p>
+						<lb facs='#facs_9_l_5' n='N004'/>&quot;The only charge, says Dr Palfrey, &quot;ever whispered against
+					<lb facs='#facs_9_l_6' n='N005'/>Dector Kirkland was that he did not know how to
+					<lb facs='#facs_9_l' n='N006'/>take care of money, manage accounts, and keep records.&quot;
+				</p>
+				<p>
+					<lb facs='#facs_9_l_39' n='N001'/>take care of money, manage accounts, and keep records.&quot;
+					<lb facs='#facs_9_l_40' n='N002'/>He presided eighteen years with great propriety over the highest
+					<lb facs='#facs_9_l_41' n='N003'/>Literary Institution in the United States. The first of April 1828
+					<lb facs='#facs_9_l_42' n='N004'/>he took leave of his pupils in the College Chapel, in a brief
+					<lb facs='#facs_9_l_43' n='N005'/>and simple address, and concluded with saying. &quot;I bid
+					<lb facs='#facs_9_l_44' n='N006'/>you an affectionate farewell. God bless you in time and
+					<lb facs='#facs_9_l_45' n='N007'/>eternity.&quot; The students of the several classes also testified their
+					<lb facs='#facs_9_l_46' n='N008'/>grateful sense of the President&apos;s paternal kindness and faithful
+					<lb facs='#facs_9_l_47' n='N009'/>care by the presentation of a beautiful and costly service of
+					<lb facs='#facs_9_l_48' n='N010'/>plate.&quot; As soon as his resignation was known addresses
+					<lb facs='#facs_9_l_49' n='N011'/>from various parts of the country, signed by his former pupils,
+					<lb facs='#facs_9_l_50' n='N012'/>were sent to him. The next month after his resignation, he
+					<lb facs='#facs_9_l_37' n='N013'/>left Cambridge and returned to Boston.
+				</p>
+				<p>
+					<lb facs='#facs_9_l_8' n='N001'/>left Cambridge and returned to Boston.
+					<lb facs='#facs_9_l_9' n='N002'/>The 28th of September following he married Elizabeth Cabot,
+					<lb facs='#facs_9_l_10' n='N003'/>the only daughter of his former friend and parishoner, George
+					<lb facs='#facs_9_l_11' n='N004'/>Cabot. This marriage was after the death of her father, who
+					<lb facs='#facs_9_l_12' n='N005'/>it was said was opposed to her marrying him. In
+					<lb facs='#facs_9_l_13' n='N006'/>October following, he and his wife commenced and performed an
+					<lb facs='#facs_9_l_1' n='N007'/>extensive tour thro the United States.
+				</p>
+				<p>
+					<lb facs='#facs_9_l_26' n='N001'/>extensive tour thro the United States.
+					<lb facs='#facs_9_l_27' n='N002'/>The 11 of April 1829, he embarked from New York, with
+					<lb facs='#facs_9_l_28' n='N003'/>his wife for Havre. After completing the usual European tour
+					<lb facs='#facs_9_l_29' n='N004'/>and spending considerable time in the principal cities on the
+					<lb facs='#facs_9_l_30' n='N005'/>Continent. He visited Alexandrina, Cairo, Palestine, and Constan=
+					<lb facs='#facs_9_l_31' n='N006'/>=tinople; and after an absence of three years and a half, he
+					<lb facs='#facs_9_l_32' n='N007'/>returned to Boston, where he spent the residue of his life. The exer=
+					<lb facs='#facs_9_l_33' n='N008'/>=cise, change of climate, diet, and company did much to im=
+					<lb facs='#facs_9_l_34' n='N009'/>=prove his health and prolong his life.
+				</p>
+				<p>
+					<lb facs='#facs_9_l_35' n='N001'/>He enjoyed for several years, &quot;A comfortable measure of bodily
+					<lb facs='#facs_9_l_36' n='N002'/>health; disabled by no definite mental infirmity, tho indisposed
+					<lb facs='#facs_9_l_38' n='N003'/>for the most part, to continuous thot or conversation; finding
+				</p>
+				<fw>[April 26, 1841]</fw>
+				
+				<pb n='631'/>
+
+					<fw>John Thornton Kirkland.</fw>
+					<p>
+						<lb facs='#facs_10_l_3' n='N004'/>happiness in his books, imparting as well as receiving pleasure
+					<lb facs='#facs_10_l_4' n='N005'/>in the society of his troops of friends.
+				</p>
+				<p>
+					<lb facs='#facs_10_l_43' n='N001'/>&quot;Not seldom would remarks proceed from him, which were
+					<lb facs='#facs_10_l_44' n='N002'/>not only instinct with the pristine vivacity and vigor, but
+					<lb facs='#facs_10_l_45' n='N003'/>which showed that trains of thot conducting to them had
+					<lb facs='#facs_10_l_46' n='N004'/>been successfully going on; and for a long season the change which
+					<lb facs='#facs_10_l_47' n='N005'/>had taken place was to be observed rather in the less frequency
+					<lb facs='#facs_10_l_48' n='N006'/>of his flashes of wit and brief furtherances of rich and crowded
+					<lb facs='#facs_10_l_49' n='N007'/>meaning, than in the abatement of their brilliancy and fulness.
+					<lb facs='#facs_10_l_50' n='N008'/>But what was brave and touching, perhaps almost beyond a parallal,
+					<lb facs='#facs_10_l_51' n='N009'/>was that the man who, wherever he went, had been accustomed
+					<lb facs='#facs_10_l_52' n='N010'/>to presidency, and who knew as well as others did, that now the
+					<lb facs='#facs_10_l_53' n='N011'/>rare brightness of his glory was departed, yet did not in action
+					<lb facs='#facs_10_l_54' n='N012'/>or word, repine at the change, nor seek to withdraw from doing
+					<lb facs='#facs_10_l_40' n='N013'/>to do.
+					<lb facs='#facs_10_l_41' n='N014'/>He found no difficulty, he felt no shame, as a man feeble enough
+					<lb facs='#facs_10_l_55' n='N015'/>all in his place which it had pleased God still to spare him power
+				</p>
+				<p>
+					<lb facs='#facs_10_l_7' n='N001'/>to do.
+					<lb facs='#facs_10_l_8' n='N002'/>He found no difficulty, he felt no shame, as a man feeble enough
+					<lb facs='#facs_10_l_9' n='N003'/>to be proud would have done, in passing to a lower step in social
+					<lb facs='#facs_10_l_10' n='N004'/>estimation. His true dignity was equal to that trial. He has been
+					<lb facs='#facs_10_l_11' n='N005'/>known to speak, in a way which showed that he had nothing to learn
+					<lb facs='#facs_10_l_12' n='N006'/>from others, of the change which had passed upon him; but that
+					<lb facs='#facs_10_l_13' n='N007'/>he never volunteered hint upon the subject, and, in what he
+					<lb facs='#facs_10_l_14' n='N008'/>did say, there was no querulousness, no abasement, no appeal to
+					<lb facs='#facs_10_l_15' n='N009'/>pity, no bait for compliments to take off the bitterness of the calamity.
+					<lb facs='#facs_10_l_16' n='N010'/>&apos;A driveller and show,&apos; thank God he never would be. It might
+					<lb facs='#facs_10_l_17' n='N011'/>be doubted, whether any thing was ever grander, in the grand
+					<lb facs='#facs_10_l_18' n='N012'/>sweep of his master mind in the old days of his consciousness of
+					<lb facs='#facs_10_l_19' n='N013'/>mastery, than in the watchful control which he held over his weakened
+					<lb facs='#facs_10_l_20' n='N014'/>faculties, giving them cheerful exercise, as far as they could be trusted,
+					<lb facs='#facs_10_l_21' n='N016'/>and stopping short when he saw, that if he advanced, it was at peril
+					<lb facs='#facs_10_l_5' n='N015'/>of appearing less than his former self.&quot; <note>(3) John G. Palfrey.</note>
+
+				</p>
+				<p>
+					<lb facs='#facs_10_l_22' n='N002'/>The last years of his life were days of mental debility, and the light within
+					<lb facs='#facs_10_l_23' n='N003'/>him became dark. He died in the City of Boston, the 26th of April 1840, in the
+					<lb facs='#facs_10_l_24' n='N004'/>seventieth year of his age.
+				</p>
+					<fw>[April 26, 1841]</fw>
+				
+			</div>
+		</body>
+	</text>
+</TEI>

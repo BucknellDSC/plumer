@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Dayton, Jonathan</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         					<div xml:id="dayton_jon" n="322-" ana="1824">
+         					   <head>Jonathan Dayton</head>
+            <p>
+               <lb/>Was a native of Elizabeth Town, New Jersey, &amp; the son of general
+               <lb/>Elias Dayton. He was a student at Princeton college when the
+               <lb/>revolutionary war commenced, &amp; considering his youth was a promising
+               <lb/>scholar. But at the early age of sixteen or seventeen, he left that
+               <lb/>institution for the military life. He entered the army &amp; continued in
+               <lb/>it during the remainder of the war. On the 26th of August 1776 con=
+               <lb/>=gress appointed him a pay master. He was afterward appointed
+               <lb/>a captain, &amp; was in many engagements against the enemy; &amp; at
+               <lb/>York Town had a command under La Fayette in storming the
+               <lb/>redoubts by which that post was defended. On this occasions he was
+               <lb/>distinguished for his bravery &amp; good conduct.
+               <lb/>After the revolutionary war he was a member of the legislature of his
+               <lb/>native State; &amp; in 1787 they appointed him a delegate to the convention
+               <lb/>which formed the constitution of the United States; which he attended
+               <lb/>[Nov 28, 1828]
+               <lb/>On the 4th of July 17 he was appointed by the New Jersey Society
+            <lb/>of Cincinnati a delegate to the general society, who appointed
+            <lb/>him a member of the committee to afford releif to the sufferring
+            <lb/>members &amp; their families.</p>
+<p>            <lb/>The same year the people of New Jersey elected him as one of their
+            <lb/>representatives to the congress of the United States. That office he held by
+            <lb/>four successive elections in the second, third, fourth &amp; fifth con=
+            <lb/>=gresses, from the 3d of March 1791to the third of March 1799.</p>
+<p>            <lb/>In 1795 he was elected speaker of the house of representatives in congress,
+            <lb/>&amp; held that distinguished post four years, with more than ordinary ef=
+            <lb/>=ficiency. His talents &amp; commanding address, his energy, promptness,
+            <lb/>&amp; decision of character were displayed with propriety &amp; great effect.
+            <lb/>On the third of March 1797 the house voted him thanks for his services
+            <lb/>as speaker.</p>
+<p>            <lb/>During the fifth congress the spirit of party, &amp; of opposition to the
+            <lb/>adiministration, had risen to a considerable height; &amp; he was a
+            <lb/>zealous decided federalist. On the 3d of March 1799, the house voted him
+            <lb/>thanks in testimony of their approbation of his conduct as speaker;
+            <lb/>but some of the opposition members voted against it. After thanking the
+            <lb/>house for their vote, he added, &quot;Permit me to say, that far from
+            <lb/>being displeased, I have, on the contrary, been very much gratified
+            <lb/>at hearing that the resolution of thanks has not been passed, as a
+            <lb/>mere matter of form, unanimously. As in all public bodies, there
+            <lb/>have been found men whose approbation must be considered as
+            <lb/>a censure, so in this honorable body, there are, unhappily, some whose
+            <lb/>censure will be regarded by all whose esteem I value, as the highest
+            <lb/>testimony of merit. About to abandon the seat which I have had
+            <lb/>the honor of holding in this branch of the general government for eight
+            <lb/>successive years, I take advantage of the moment which precedes
+            <lb/>our seperation, to bid you, gentlemen, an affectionate farewell.&quot;
+            <lb/>As he enjoyed the confidence &amp; esteem of general Washington, when he
+            <lb/>accepted the command of the provisional army that was raised in 1798
+            <lb/>on account of the war that was expected with France, the general recom=
+            <lb/>=mended Dayton to be appointed a general officer in that army;
+            <lb/>&amp; in July of that year he was accordingly appointed a brigadier ge=
+            <lb/>=neral. In September of the same year, Princeton college conferred
+            <lb/>on him the degree of doctor of laws.</p>
+<p>            <lb/>In 1799 the legislature of New Jersey appointed him a senator to congress. He
+            <lb/>took his seat in the Senate of the United States on the 5th of December, &amp; held it
+            <lb/>thro the sixth, seventh, &amp; eight congresses, which ended on the 3d of March
+            <lb/>1805. In that office he performed his duty to the general satisfaction
+            <lb/>of his constitutients. On account of the open, bold, &amp; explicit manner
+            <lb/>in which he expressed his opinions in debate, as well as in private
+            <lb/>conversation, the republican party, to whom he was opposed styled
+            <lb/>him the broad axe of the Senate. In debate, in which he frequently
+            <lb/>took a part, he was animated, energetic, &amp; lucid, but neither eloquent
+            <lb/>or persuasive. His voice was strong, clear &amp; distinct, but not sonerous.
+            <lb/>In 1803 De Witt Clinton, a Senator from New York, impugned
+            <lb/>his motive in moving to postpone the consideration of a proposition
+            <lb/>to amend the constitution. Mr Dayton saw &amp; observed, That the gentle=
+            <lb/>=man from New York unable to answer his arguments, had resorted to
+            <lb/>the base subterfuge of imagining his motives. Such remarks, he said, requi=
+            <lb/>=red from him a different reply, which a respect for the Senate re=
+            <lb/>=strained him from making; but the gentleman should hear from
+            <lb/>him at a future hour &amp; in another place. In the evening he sent a note
+            <lb/>to mr Clinton _demanding satisfaction_, but Clinton declined. Dayton
+            <lb/>then sent him a challenge; Clinton wrote him a letter apologi=
+            <lb/>=zing &amp; making concessions for what he had said &amp; a letter addressed
+            <lb/>to the Senate, which next was publickly read in the Senate, with
+            <lb/>which the general was satisfied.</p>
+<p>            <lb/>Having served fourteen years in succession as a member of
+            <lb/>congress, he retired to private life, in his native village.
+            <lb/>There is no room to doubt that in the year 1806 he was an asso=
+            <lb/>=ciate with Aaron Burr in his conspiracy against the government
+            <lb/>of the United States. On the 26th of June 1807, the grand jury at the
+            <lb/>circuit court of the United States in Virginia, found a bill of in=
+            <lb/>= dictment charging him with being a confederate with
+            <lb/>Burr, whom they indicted of treason. But the
+            <lb/>general was not convicted.</p>
+<p>            <lb/>He was too fond of the gaming table, &amp; indulged too freely in the
+            <lb/>use of vicious &amp; ardent spirits.</p>
+<p>            <lb/>When La Fayette visited New Jersey, the governor of that State ap=
+            <lb/>=pointed Dayton general of the troops, who assembled to pay military
+            <lb/>honors to their distinguished guest. In performing that com=
+            <lb/>=mand he suffered too much fatigue for his strength, &amp; it brot on
+            <lb/>a fever which terminated fatally. He died at his own house in
+            <lb/>Elizabeth Town, the 9th of October 1824, in the 64th year of his age.</p></div>
+      </body>
+  </text>
+</TEI>

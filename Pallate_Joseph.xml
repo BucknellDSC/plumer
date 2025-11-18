@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Pallate, Joseph</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="pallate_jose" n="21|304" ana="1823">
+            <head>Joseph Pallate</head>
+            <p><lb/>Was a foreiger, and it was beleived a native of Spain.
+               <lb/>It is said he came to America when he was sixteen or seventeen
+               <lb/>years of age. He died at Canterbury in New Hampshire, in
+               <lb/>December 1823, aged one hundred and six years of age.</p></div>
+      </body>
+  </text>
+</TEI>

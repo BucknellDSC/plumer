@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Barnar, Mary</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <pb n='21' ana="304"/>
+            <div xml:id="barnard_mar" n="21|304" ana="1823">
+               <head>Mary Barnard</head>
+                  <p><lb/>Was born in April 1723. She survived her husband. She was the
+                  <lb/>mother of the reverend Jeremiah Barnard of Amherst, New Hamp=
+                  <lb/>= shire. She retained her faculties till the close of life. She died at
+                  <lb/>Amherst on the 13th of October, 1823, aged one hundred years and
+                  <lb/>six months.</p>
+            </div>
+
+      </body>
+  </text>
+</TEI>

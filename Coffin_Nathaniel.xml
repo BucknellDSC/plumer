@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+   schematypens="https://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Coffin, Nathaniel</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>William Plumer Biographies Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>New Hampshire Historical Society</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <div xml:id="coffin_nath" n="372-375" ana="1826">
+
+            <pb n='87' ana="372"/>
+            <head>Nathaniel Coffin</head>
+            <p>
+               <lb/>The son of doctor Nathaniel Coffin was born at Portland, in
+               <lb/>Maine the 20th of April 1744. He studied medicine under the direction
+               <lb/>of his father. But at the age of eighteen he embarked for England
+               <lb/>and prosecuted his studies at Greys and St. Thomas hospitals. There he
+               <lb/>was attentive to his study. His ready tact and practical good sense
+               <lb/>enabled him to acquire much useful knowlege. In 1765, he returned
+               <lb/>from England to Portland. In 1766, the time his father died, he was qua=
+               <lb/>=lified for an extensive and arduous practise, and soon acquired it.</p>
+<p>               <lb/>In 1770, he married the amiable, accomplished, and only daughter
+               <lb/>of Isaac Foster of Charlestown. By her he had eleven childen, five sons
+               <pb n='88' ana="373"/>
+                  <lb/>and six daughters. All the daughters, except one who died young,
+                  <lb/>were married, but neither of the sons.</p>
+<p>                  <lb/>At the commencement, &amp; during all the revolutionary war, his
+                  <lb/>travels as a physician and surgeon were extensive. The rapid
+                  <lb/>increase of population after the close of that war, confined his professi=
+                  <lb/>=onal labors, principally to his native town. There he had an increase
+                  <lb/>of patients, and a constant demand for his time and talents.</p>
+<p>                  <lb/>He was in favor of the American revolution. In 1775, he was one
+                  <lb/>of the three, who were appointed a committee by the town of Fal=
+                  <lb/>=mouth, now Portland, to expostulate with captain Mowatt, who had
+                  <lb/>formally threatened to burn the town. In this mission, the doctor was
+                  <lb/>not successful. After the town was burnt, he was the first who returned to
+                  <lb/>it. He animated the people, and they, with him, gradually began to build.
+                  <lb/>His services, at this period, were peculiarly acceptable.</p>
+<p>                  <lb/>&quot;As a surgeon, doctor Coffin was in his native town ranked at the
+                  <lb/>head of his profession; always prompt and ready, with a resolution that
+                  <lb/>never wavered in the boldest operations, with an eye steadily fixed on
+                  <lb/>his object, and a hand that never trembled, and all the practical knowlege
+                  <lb/>of anatomy essential to the successful treatment of surgical diseases,
+                  <lb/>he was prepared to accomplish what no other practitioner around
+                  <lb/>him presumed to undertake. If he possessed a peculiar facility in any
+                  <lb/>one branch of his profession, it certainly was operative surgery. It is
+                  <lb/>worthy of remark; that doctor Coffin performed operations equally well
+                  <lb/>with either hand. Some of his operations were performed at the advanced
+                  <lb/>age of eighty, with all the promptness and decision of a youthful
+                  <lb/>professor.</p>
+<p>                  <lb/>&quot;His reputation was also high as a medical professor; and what is
+                  <lb/>said of the learned and distinguished doctor Baillie, may with truth
+                  <lb/>be applied to him: &apos;He had a most natural unassuming but decided
+                  <lb/>manner, which in the exercise of his professional duties was the same
+                  <lb/>to all persons and on all occasions. His mind was always quiet
+                  <lb/>but eagerly directed to the investigation of the symptoms of the
+                  <lb/>disease, and he had so distinct and systematic mode of putting ques=
+                  <lb/>=tions, that the answer often presented a corrected view of the
+                  <lb/>whole, and could not fail to impress the patient with his clear and
+                  <lb/>comprehensive knowlege.&apos;</p>
+<p>                  <lb/>&quot;He was honored with all those professional distinctions which
+                  <lb/>his merits and attainments so truly deserved. The honorary degree of
+                  <lb/>doctor in medicine was conferred on him by the college in Brunswic;
+                  <lb/>he was the first president of the medical society in Maine, and for many
+                  <lb/>years discharged the duties of hospital surgeon for marine patients in Maine
+   <pb n='89' ana="374"/>
+   <lb/>&quot;Possessing a constitution naturally healthy and vigorous, and a mind
+   <lb/>resolute and intelligent, there was no peril which he was not prepared to
+   <lb/>encounter, and no adversity which he could not endure, and he has
+   <lb/>well merited the distinction awarded him by the public, for his constant
+   <lb/>and unremitted exertions during a period of more than sixty years.</p>
+<p>   <lb/>Doctor Coffin was surrounded in the early part of his career, by suffering
+   <lb/>friends and patients, but his life was closed amid the blessings of freedom
+   <lb/>and independence. In the peaceful evening of his days, all the enjoyment
+   <lb/>of prosperity and affection clustered around his dwelling; but it should
+   <lb/>not be forgotten that the respectability and happiness he then experienced
+   <lb/>were the well earned reward of the virtues, the talents, and the faithfulness
+   <lb/>of early years.</p>
+<p>   <lb/>&quot;It appears that doctor Coffin had no ambition to figure as an author
+   <lb/>tho he read the best medical publications, and reflected attentively on what
+   <lb/>he read. We are not aware that he has left behind him any papers for the
+   <lb/>public eye. This is to be regretted, for no one had a better opportunity for
+   <lb/>noticing the diseases of our climate for the last half century, and of recor=
+   <lb/>=ding the various changes which they have assumed, and the con=
+   <lb/>=sequent change of practise, which must necessarily have followed
+   <lb/>in their treatment and cure.</p>
+<p>   <lb/>&quot;His private character, tho well known only to a small circle of fellow
+   <lb/>citizens and friends, will never be effaced from their memory. The
+   <lb/>keenness and ready tact of his intellect, increased by the peculiar and
+   <lb/>difficult circumstances in which he commenced practise, his sound judg=
+   <lb/>=ment, founded on long experience and rational deduction, the perfect
+   <lb/>simplicity and singleness of his heart, his benevolence and readiness to
+   <lb/>answer the call of duty or humanity at the risk of any personal sacrifice,
+   <lb/>his fondness for the young and his affectionate solicitude to promote their
+   <lb/>happiness, and his equanimity and courage in cases of misfortune and dif=
+   <lb/>=ficulty, are qualities, whicn, altho they do not make much figure in a
+   <lb/>narrative, insure to their possessor respect and happiness, and shed a pure
+   <lb/>and sacred light around the memory of departed worth.</p>
+<p>   <lb/>&quot;In his manners he was a polished specimen of the state of American
+   <lb/>society existing before the revolution; he was one of the most graceful
+   <lb/>gentlemen of the old school, and his deportment was marked by a
+   <lb/>uniform and captivating urbanity.</p>
+<p>   <lb/>&quot;His long experience, added to his varied knowlege, rendered his servi=
+   <lb/>=ces valuable to the last, and the faculties of his mind retained a singular
+   <lb/>freshness, even in the ordinary decays of nature.</p>
+<p>   <lb/>&quot;He made an early profession of his religious principles, and was
+               <pb n='90'/>
+               <lb/>one of the first who united in the Unitarian faith with the reverend
+               <lb/>doctor Freeman of Boston, more than forty years ago; and for a num=
+               <lb/>=ber of years since, he was associated with the church of the first parish
+               <lb/>in his native place.</p>
+<p>               <lb/>The manner of his disease is briefly told. In 1823, he had a slight
+               <lb/>attack of the asthma which disappeared in a few days; but it returned in April
+               <lb/>1824, and brot on an extreme debility, which threatened his life,
+               <lb/>and ended by a general breaking up of his robust and healthy
+               <lb/>constitution. From this period he began to decline, while a gouty
+               <lb/>affection appearing, produced, according to its ordinary effects on a
+               <lb/>debilitated system, hydrothorax, which at last proved fatal, not with=
+               <lb/>=standing the unremitted and affectionate attentions of an anxious
+               <lb/>family, and the constant services of his medical friends, with as
+               <lb/>little bodily suffering as could be expected, and a mind but
+               <lb/>slightly impaired, he expired on the 18th of October 1826. It may
+               <lb/>be noticed, that he died on the anniversary of the destruction of
+               <lb/>Portland, which he survived fifty one years.&quot; (1) He lived eighty
+               <lb/>two years and six months.</p>
+         </div>
+      </body>
+  </text>
+</TEI>

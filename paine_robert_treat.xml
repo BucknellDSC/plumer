@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/LEAF-VRE/code_snippets/refs/heads/main/CSS/leaf.css" title="LEAF" alternate="no"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Robert Treat Paine</title>
+            <author>William Plumer</author>
+         </titleStmt>
+         <publicationStmt>
+            <p>The Plumer Project</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_001.jpg" n="1"/>
+         <head>Robert Treat Paine</head>
+         <p><lb/>Was born at Boston, Massachusetts, on the 11th of March 1731. His
+         <lb/>father for a few years was pastor of a church at Weymouth, but the delicate
+         <lb/>&amp; feeble state of his health induced him to seperate from his people, &amp;
+         <lb/>remove to Boston, where he engaged in business as a merchant, in which
+         <lb/>he was unfortunate. His mother was the grand-daughter of governor
+         <lb/>Treat of Connecticut, from whom he derived his second name.</p>
+         <p><lb/>The early preparatory &amp; classical education of the son, was under the,
+         <lb/>direction of the celebrated Mr Level, an instructor of youth in Boston.
+         <lb/>In the year 1745, being about fourteen years of age, he entered as a stu=
+         <lb/>=dent at Harvard University; &amp; in 1749 graduated there.</p>
+         <p><lb/>For several years after he left college, his pursuits appear to have been of a
+         <lb/>miscellancous nature. For some time he was employed in teaching a
+         <lb/>public school in a country town. He devoted a portion of his time to
+         <lb/>the study of theology; &amp; on that subject formed opinions that were liberal
+         <lb/>&amp; rational. In 1755 he was a few months with the troops of Massachusetts;
+         <lb/>&amp; occasionally preached in the pulpits of the regular clergy in Boston. He
+         <lb/>made a voyage to Europe, to which he was induced by a desire to acquire
+         <lb/>means to assist his father &amp; family, who were in reduced circumstan=
+         <lb/>=ces, &amp; some of whom were of a very infirm &amp; sickly constitution. His
+         <lb/>conduct in this respect, was highly credible to him; &amp; he continued to
+         <lb/>afford support to a maiden sister till her death, which was not till
+         <lb/>she was far advanced in years. He never suffered her to want.</p>
+         <p><lb/>tho he had a large family to maintain, &amp; no estate but such as he
+         <lb/>acquired by his own industry &amp; prudence. He also contributed to the sup=
+         <lb/>=port of his father for several years in the latter part of his life, who
+         <lb/>had been unsuccessful in business; &amp; the attention &amp; respect which he
+         <lb/>always shewed to an unfortunate, but worthy parent, merits
+         <lb/>commendation.</p>
+         <p><lb/>After his return from Europe, he engaged in the study of law, with
+         <lb/>Benjamin Pratt an eminent lawyer, who afterwards was chief justice of
+         <fw type="catch">[Feby 9, 1830]</fw>
+            <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_002.jpg" n="2"/>
+            <fw type="header"><date when-iso="1814">1814</date>. <persName>Robert Treat
+                  Paine</persName>.</fw> 
+         <lb/>New York. But having no pecuniary assistance from his father, he was
+         <lb/>obliged, during this period, to resort again to the profession of a school
+         <lb/>=master for his support; which prevented him from finishing his
+         <lb/>professional studies, &amp; entering into the practise of the law as soon as
+         <lb/>otherwise, he would have done; but he came to the courts with more
+         <lb/>weight of character, maturity of judgment, &amp; knowledge of men and
+         <lb/>things then most of his contemporaries.</p>
+         <p><lb/>He was admitted to the Bar, &amp; took up his residence in Boston, where
+         <lb/>he remained a short time, &amp; then removed to Taunton in the county of
+         <lb/>Bristol, where he continued for many years; &amp; there married a lady
+         <lb/>who survived him. While he remained at Taunton he fequently
+         <lb/>attended courts in other counties. As a lawyer he was learned, as an ad-
+         <lb/>=vocate argumentative, discriminating, prompt, &amp; satirical. He was
+         <lb/>thoroughly acquainted with the great principles of common law, with decisions &amp;
+         <lb/>precedents of courts; &amp; ever ready to reply to his opponents with pertinence &amp;
+         <lb/>effect, or to fixe the attention of the jury by just &amp; appropriate remarks.
+         <lb/>He was attentive to every thing he undertook, &amp; rapidly acquired busi=
+         <lb/>=ness &amp; confidence; &amp; stood high in the profession.</p>
+         <p><lb/>He was devoted to the interest of his country, &amp; early opposed the encroach=
+         <lb/>=ments of the British government; &amp; was a constant, firm, &amp; zealous
+         <lb/>advocate for the American revolution. About the year 1769 he was a re=
+         <lb/>presentative in the provincial legislature. In 1773 he was a representative,
+         <lb/>&amp; member of the committee who reported an address to Lord Dartmouth
+         <lb/>upon the oppressive acts of the British administration; &amp; one of the
+         <lb/>committee to manage the impeachment against Peter Oliver chief justice
+         <lb/>of the Supreme court. He was also chairman of the committee of Taunton
+         <lb/>upon the subject of American grievances, &amp; took a decided part in=
+         <lb/>=dicating the rights of the colonies. In 1774 he was again a representative
+         <lb/>in the legislature, &amp; was an active influential member; &amp; one of the com=
+         <lb/>=mittee who recommended the calling of a general congress.</p>
+         <p><lb/>In 1774 the Massachusetts house of representatives elected him a member of
+         <lb/>the continental congress; &amp; by annual elections he held that place till the
+         <lb/>close of the year 1778. In 1796 he signed the declaration of independence.
+         <lb/>As a member of congress he was firm, resolute, &amp; determined active and
+         <lb/>efficient. He was a member of several important committees, &amp; one
+         <lb/>the general committee from the northern States, to regulate the price of
+         <lb/>labor, provisions, manufactures etc. In congress, &amp; in committees, he displayed
+         <lb/>sound discriminating judgment, &amp; practical wisdom; yet with these qualities
+         <lb/>he had a frankness &amp; severity which produced enemies to him, &amp; obstructed
+         <lb/>his usefulness. He had a voice whose tones were a deep base, &amp; a serious
+               <fw type="catch">[<date when-iso="1830-02-09">Feby 9, 1830</date>]</fw>
+            <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_003.jpg" n="3"/>
+            <fw type="header"><date when-iso="1814">1814</date>. <persName>Robert Treat
+                  Paine</persName>.</fw> 
+            <lb/>if not stern expression of countenance, which gave him an appearance of
+            <lb/>greater severity than he possessed. Yet he had kind feelings, &amp; a
+            <lb/>strong relish of humor,
+            <lb/>tho with this peculiarty, that his perception of it was not quick, &amp; the
+            <lb/>report of his laugh was sometimes not heard, till the flash of the jest had
+            <lb/>entirely vanished. But his talents, integrity, &amp; great decision of character
+            <lb/>commanded respect - indeed few men contributed more than he did
+            <lb/>to the support of the revolution.</p>
+            <p><lb/>In 1774 &amp; 1775 he was a member of the Massachusetts provincial con=
+            <lb/>=gress. In 1777 was a representative in the legislature of that State, and
+            <lb/>part of the time speaker of the house; in 1778 he was also a representative,
+            <lb/>&amp; a member of the committee who drafted a constitution for that State;
+            <lb/>but the people did not approve of it. In 1779 he was a member of
+            <lb/>the Massachusetts convention, &amp; of the committee who drew the constitution,
+            <lb/>which the people in 1780 adopted. In 1775 &amp; 1779 he was a mem
+            <lb/>=ber of the executive council. There appointments occupied nearly the whole
+            <lb/>of his time in public service.</p>
+            <p><lb/>In 1778 he was appointed attorney general of Massachusetts; &amp; in October
+            <lb/>1780, as soon as the government was organized under the constitution,
+            <lb/>he was again appointed the attorney general of the commonwealth
+            <lb/>&amp; held &amp; executed that office with great fidelity till 1790. To those
+            <lb/>who were habitually vicious &amp; dissolute, he was severe &amp; indignant.
+            <lb/>In 1775 he was appointed a judge of the supreme court under the Massa
+            <lb/>=chusetts provincial congress, but it being incompatible with his
+            <lb/>duty as a member of the continental congress, he declined the appoint=
+            <lb/>=ment. In January 1790 he was again appointed a judge of that court;
+            <lb/>accepted &amp; held that office till 1804, when he had attained the age of seven=
+            <lb/>=ty three years. Being too infirm to travel the circuit of the court,
+            <lb/>which was a journey of several hundred miles; &amp; his deafness in a
+            <lb/>great measure disqualified him for the trust; &amp; after having performed
+            <lb/>the duties of that important office fourteen years, he resigned. During
+            <lb/>the time he was on the bench, he used his official authority &amp; influ=
+            <lb/>=ence in favor of literary &amp; religious institutions; which he considered
+            <lb/>essential to the support of morals &amp; rational freedom. He constantly
+            <lb/>urged upon grand jurors the importance of seeing the laws duly
+            <lb/>executed, for the maintainance of schools &amp; a learned ministry,
+            <lb/>in all the towns. But with all his good qualities, as a judge he
+            <lb/>was too severe against offenders, too prone to convict, and too
+            <lb/>ready to punish. <fw type="footer">[<date
+                  when-iso="1830-02-09">Feby 9. 1830</date>]</fw></p>
+         <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_004.jpg" n="4"/>
+         
+            <fw type="header"><date when-iso="1814">1814</date>. <persName>Robert Treat
+                  Paine</persName>.</fw> 
+            <p><lb/>He was a decided friend to the constitution of the United States, which
+            <lb/>he supported both by his writings &amp; conversations. He employed his
+            <lb/>influence in favor of the administrations of Washington &amp; the older
+            <lb/>Adams; &amp; during the initial periods of 1794 &amp; 1779 he advocated the
+            <lb/>measures of government, with great zeal, energy, &amp; ability; believing
+            <lb/>those measures essential to the interest of his country.</p>
+            <p><lb/>He was a patron of useful learning, &amp; held a high rank among the
+            <lb/>literary men our country. He was one of the founders of the Ameri=
+            <lb/>=can Academy of Arts &amp; Sciences &amp; one of its councillors from its
+            <lb/>establishment in 1780 till his death. In 1806, Harvard University
+            <lb/>conferred on him the degree of doctor of laws. He read much &amp; thot
+            <lb/>much. His knowledge was extensive &amp; well digested. His memory
+            <lb/>retentive &amp; ready &amp; his measures practical &amp; operative.
+            <lb/>He possessed much of the peculiar spirit of the early settlers of New
+            <lb/>England. He was a firm decided believer in christianity; but laid
+            <lb/>little stress on speculative opinions, which have been so often,
+            <lb/>unhappily, the occasion of bitter &amp; disreputable contentions among
+            <lb/>professors of religion. He was the friend of christians, &amp; the patron of
+            <lb/>their ministers.</p>
+            <p><lb/>He was literally a man of decision, &amp; of strong passions, but was
+            <lb/>upright &amp; strictly honest. His language was plain &amp; blunt, &amp; his
+            <lb/>manner partook more of roughness than of the polish of the polite
+            <lb/>world. For a man of such strong passions, his habits were regular
+            <lb/>&amp; mild, &amp; his temper cheerful.</p>
+            <p><lb/>Tho he devoted much of his time to the public, he was much with 
+            <lb/>family; &amp; as a companion &amp; father was affectionate, provident, ex=
+            <lb/>emplary, &amp; endeared. He was domestic in his habits, &amp; his family
+            <lb/>circle was the scene of unrestrained freedom &amp; enjoyment. His
+            <lb/>children were well educated, &amp; every effort was made, on his
+            <lb/>part, to make them useful &amp; respectable in society. But he did not
+            <lb/>allow his fondness for them, to countenance any extravagance which
+            <lb/>his pecuniary circumstances would not warrant, without being
+            <lb/>unjust to others. His attachments, public &amp; private, were warm &amp;
+            <lb/>sincere. Of a most active mind, &amp; social dispositions, he cheered
+            <lb/>the circle of kindred, friendship, &amp; neighbourhood.</p>
+            <p><lb/>Soon after he resigned the office of judge, he was elected a mem=
+            <lb/>=ber of the executive council in the commonwealth for the year
+            <lb/>1805; but declined a re-election, &amp; resolutely withdrew from pub=
+            <lb/>=lic life. After that period, &amp; till his death, he retained his mental 
+            <fw type="footer">[<date when-iso="1830-02-09">Feby 9,
+               1830</date>]</fw>
+               <pb facs="https://leaf.bucknell.edu/sites/default/files/2024-12/plumer_vol5_005.jpg" n="5"/>
+            <fw type="header"><date when-iso="1814">1814</date>. <persName>Robert Treat
+                  Paine</persName>.</fw> 
+               <lb/>faculties in great vigor. He was intelligent, inquisitive, &amp;
+               <lb/>judicious. His memory was strong-he would relate, with
+               <lb/>much satisfaction, the scenes thro which he had passed, con=
+               <lb/>=nected with the danger &amp; prosperity of his country. In conversa=
+               <lb/>=tion with old &amp; young, he was sprightly, communicative,
+               <lb/>&amp; instructive. He was prone to indulge in repartee &amp; wit. And
+               <lb/>while he allowed himself in playful severity towards others,
+               <lb/>he was not offended in being the subject of similar raillery.
+               <lb/>Many of his last years were spent in Boston; &amp; then he
+               <lb/>died on the 11th day of May 1814 in the 84th year of his age.</p>
+      </body>
+   </text>
+</TEI>
